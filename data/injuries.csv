@@ -2,7 +2,7 @@ team,player,pos,status,injury
 ANA,A.J. Greer,LW,IR,Upper Body
 ANA,Leo Carlsson,C,IR,Upper Body
 ANA,Ryan Poehling,C,IR,Knee
-BOS,David Pastrnak,RW,Day-To-Day,Lower Body
+BOS,David Pastrnak,RW,Out,Lower Body
 BOS,James Hagens,C,IR,Back
 BUF,Konsta Helenius,C,IR,Upper Body
 BUF,Matt Grzelcyk,D,IR,Lower Body
@@ -11,9 +11,9 @@ BUF,Tyson Kozak,C,IR,Undisclosed
 BUF,Zach Benson,LW,Day-To-Day,Upper Body
 CAR,Nikolaj Ehlers,LW,Day-To-Day,Lower Body
 CBJ,Denton Mateychuk,D,Day-To-Day,Concussion
+CGY,Brennan Othmann,LW,Out,Upper Body
 CGY,Jonathan Huberdeau,LW,IR,Hip
 CGY,Kevin Bahl,D,IR,Achilles
-CGY,Martin Pospisil,C,Out,Upper Body
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 CHI,Jordan Greenway,LW,Day-To-Day,Upper Body
@@ -69,7 +69,7 @@ PIT,Nick Robertson,LW,IR,Lower Body
 PIT,Ryan Graves,D,IR,Knee
 SEA,Jake O'Brien,C,IR,Lower Body
 SEA,Jared McCann,LW,IR,Lower Body
-SEA,Philipp Grubauer,G,Day-To-Day,Upper Body
+SEA,Philipp Grubauer,G,IR,Upper Body
 SJS,Igor Chernyshov,LW,IR,Upper Body
 SJS,Jacob Trouba,D,Out,Lower Body
 SJS,Kiefer Sherwood,LW,IR,Upper Body
