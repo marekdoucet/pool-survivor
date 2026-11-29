@@ -30,9 +30,9 @@ DET,Sam Montembeault,G,IR,Lower Body
 DET,Simon Edvinsson,D,IR,Contract Dispute
 DET,William Wallinder,D,Out,Upper Body
 EDM,Alec Regula,D,IR,Undisclosed
+EDM,Colton Dach,C,Out,Undisclosed
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
-EDM,Matt Savoie,C,IR,Lower Body
 EDM,Mattias Janmark,C,IR,Undisclosed
 EDM,Zach Hyman,LW,Out,Impaired Vision
 FLA,Garnet Hathaway,RW,Out,Lower Body
@@ -46,6 +46,7 @@ NJD,Brenden Dillon,D,Suspension,Suspension
 NJD,Johnathan Kovacevic,D,IR,Ankle
 NJD,Seamus Casey,D,IR,Knee
 NYI,Alexander Romanov,D,IR,Knee
+NYI,Anthony Duclair,LW,Day-To-Day,Lower Body
 NYI,Kyle Palmieri,C,IR,Knee
 NYI,Ryan Pulock,D,Out,Shoulder
 NYR,Adam Sykora,LW,IR,Lower Body
@@ -83,6 +84,7 @@ STL,Tyler Tucker,D,IR,Knee
 TBL,Brandon Hagel,LW,Out,Lower Body
 TBL,Conor Geekie,C,IR,Shoulder
 TBL,Erik Cernak,D,Out,Illness
+TBL,Nikita Kucherov,RW,Day-To-Day,Undisclosed
 TBL,Pontus Holmberg,RW,IR,Lower Body
 TBL,Victor Hedman,D,Out,Undisclosed
 TOR,Cade Webber,D,IR,Elbow
@@ -96,6 +98,7 @@ TOR,William Villeneuve,D,IR,Knee
 UTA,John Marino,D,IR,Upper Body
 UTA,Maveric Lamoureux,D,IR,Shoulder
 UTA,Michael Carcone,LW,IR,Upper Body
+UTA,Mikhail Sergachev,D,Day-To-Day,Lower Body
 UTA,Nate Schmidt,D,IR,Upper Body
 UTA,Nick Schmaltz,C,IR,Lower Body
 VAN,Brendan Gallagher,RW,IR,Lower Body
@@ -110,5 +113,6 @@ WPG,Isak Rosen,RW,IR,Undisclosed
 WPG,Josh Morrissey,D,Out,Undisclosed
 WPG,Nick Bjugstad,C,IR,Pectoral
 WPG,Vladislav Namestnikov,C,IR,Lower Body
+WSH,Jakob Chychrun,D,Day-To-Day,Upper Body
 WSH,Jordan Kyrou,RW,IR,Upper Body
 WSH,Rasmus Sandin,D,IR,Knee
