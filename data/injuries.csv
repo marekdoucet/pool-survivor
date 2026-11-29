@@ -20,7 +20,7 @@ CHI,Patrick Kane,RW,IR,Lower Body
 CHI,Tyler Bertuzzi,LW,Day-To-Day,Illness
 COL,Gavin Brindley,C,IR,Concussion
 COL,Josh Manson,D,IR,Ankle
-COL,Martin Necas,C,Day-To-Day,Upper Body
+COL,Martin Necas,C,Out,Upper Body
 COL,Nathan MacKinnon,C,IR,Lower Body
 COL,Zachary L'Heureux,LW,IR,Upper Body
 DAL,Kyle Capobianco,D,IR,Leg
@@ -28,9 +28,9 @@ DAL,Lian Bichsel,D,IR,Lower Body
 DAL,Matt Duchene,C,IR,Abdomen
 DET,Sam Montembeault,G,IR,Lower Body
 DET,Simon Edvinsson,D,IR,Contract Dispute
-DET,William Wallinder,D,Day-To-Day,Upper Body
+DET,William Wallinder,D,Out,Upper Body
 EDM,Alec Regula,D,IR,Undisclosed
-EDM,Filip Hallander,C,Out,Knee
+EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
 EDM,Matt Savoie,C,IR,Lower Body
 EDM,Mattias Janmark,C,IR,Undisclosed
@@ -43,7 +43,6 @@ MIN,Olli Maatta,D,IR,Upper Body
 MIN,Quinn Hughes,D,IR,Upper Body
 NJD,Anthony Mantha,RW,IR,Neck
 NJD,Brenden Dillon,D,Suspension,Suspension
-NJD,Declan Chisholm,D,Day-To-Day,Illness
 NJD,Johnathan Kovacevic,D,IR,Ankle
 NJD,Seamus Casey,D,IR,Knee
 NYI,Alexander Romanov,D,IR,Knee
@@ -59,12 +58,14 @@ NYR,Oliver Bjorkstrand,RW,IR,Upper Body
 NYR,Pavel Dorofeyev,RW,IR,Lower Body
 OTT,Warren Foegele,LW,IR,Knee
 OTT,William Eklund,LW,IR,Ankle
+PHI,Matvei Michkov,RW,Out,Illness
 PHI,Nikita Grebenkin,RW,IR,Back
-PHI,Owen Tippett,RW,Day-To-Day,Lower Body
+PHI,Owen Tippett,RW,Out,Lower Body
 PIT,Bryan Rust,RW,IR,Lower Body
 PIT,Egor Chinakhov,RW,IR,Undisclosed
 PIT,Elmer Soderblom,LW,IR,Upper Body
 PIT,Nick Robertson,LW,IR,Lower Body
+PIT,Rickard Rakell,RW,Out,Lower Body
 PIT,Ryan Graves,D,IR,Knee
 SEA,Jake O'Brien,C,IR,Lower Body
 SEA,Jared McCann,LW,IR,Lower Body
@@ -79,15 +80,15 @@ STL,Dillon Dube,C,IR,Neck
 STL,Jimmy Snuggerud,RW,IR,Upper Body
 STL,Torey Krug,D,IR,Ankle
 STL,Tyler Tucker,D,IR,Knee
+TBL,Brandon Hagel,LW,Out,Lower Body
 TBL,Conor Geekie,C,IR,Shoulder
-TBL,Erik Cernak,D,Day-To-Day,Illness
+TBL,Erik Cernak,D,Out,Illness
 TBL,Pontus Holmberg,RW,IR,Lower Body
-TBL,Victor Hedman,D,Day-To-Day,Undisclosed
+TBL,Victor Hedman,D,Out,Undisclosed
 TOR,Cade Webber,D,IR,Elbow
 TOR,Chris Tanev,D,IR,Lower Body
 TOR,Cole McWard,D,IR,Lower Body
 TOR,Elvis Merzlikins,G,IR,Shoulder
-TOR,Jack Roslovic,C,Day-To-Day,Upper Body
 TOR,Marshall Rifai,D,IR,Lower Body
 TOR,Max Domi,C,IR,Back
 TOR,Miles Wood,LW,IR,Undisclosed
@@ -103,8 +104,10 @@ VAN,Filip Chytil,C,Day-To-Day,Undisclosed
 VAN,Guillaume Brisebois,D,IR,Undisclosed
 VAN,Mackenzie MacEachern,LW,IR,Undisclosed
 VAN,Thatcher Demko,G,IR,Hip
+VGK,Mark Stone,RW,Out,Undisclosed
 WPG,Dylan DeMelo,D,IR,Lower Body
 WPG,Isak Rosen,RW,IR,Undisclosed
+WPG,Josh Morrissey,D,Out,Undisclosed
 WPG,Nick Bjugstad,C,IR,Pectoral
 WPG,Vladislav Namestnikov,C,IR,Lower Body
 WSH,Jordan Kyrou,RW,IR,Upper Body
