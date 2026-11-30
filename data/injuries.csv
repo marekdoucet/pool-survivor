@@ -2,7 +2,7 @@ team,player,pos,status,injury
 ANA,A.J. Greer,LW,IR,Upper Body
 ANA,Leo Carlsson,C,IR,Upper Body
 BOS,David Pastrnak,RW,Out,Lower Body
-BOS,James Hagens,C,IR,Back
+BOS,Elias Lindholm,C,Day-To-Day,Upper Body
 BUF,Konsta Helenius,C,IR,Upper Body
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Undisclosed
@@ -46,7 +46,7 @@ NJD,Anthony Mantha,RW,IR,Neck
 NJD,Brenden Dillon,D,Suspension,Suspension
 NJD,Johnathan Kovacevic,D,IR,Ankle
 NYI,Alexander Romanov,D,IR,Knee
-NYI,Anthony Duclair,LW,Day-To-Day,Lower Body
+NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Kyle Palmieri,C,IR,Knee
 NYI,Ryan Pulock,D,Out,Shoulder
 NYR,Adam Sykora,LW,IR,Lower Body
@@ -104,6 +104,7 @@ UTA,Mikhail Sergachev,D,Day-To-Day,Lower Body
 UTA,Nate Schmidt,D,IR,Upper Body
 UTA,Nick Schmaltz,C,IR,Lower Body
 VAN,Brendan Gallagher,RW,IR,Lower Body
+VAN,Elias N. Pettersson,D,Day-To-Day,Undisclosed
 VAN,Elias Pettersson,C,IR,Upper Body
 VAN,Filip Chytil,C,Out,Upper Body
 VAN,Guillaume Brisebois,D,IR,Undisclosed
