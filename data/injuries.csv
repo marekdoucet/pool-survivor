@@ -8,17 +8,16 @@ BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Undisclosed
 BUF,Tyson Kozak,C,IR,Undisclosed
 BUF,Zach Benson,LW,Out,Upper Body
-CAR,Logan Stankoven,C,Day-To-Day,Undisclosed
-CAR,Nikolaj Ehlers,LW,Day-To-Day,Lower Body
+CAR,Logan Stankoven,C,Out,Lower Body
+CAR,Nikolaj Ehlers,LW,Out,Lower Body
 CBJ,Denton Mateychuk,D,Out,Concussion
 CGY,Brennan Othmann,LW,Out,Upper Body
 CGY,Jonathan Huberdeau,LW,IR,Hip
 CGY,Kevin Bahl,D,IR,Achilles
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
-CHI,Jordan Greenway,LW,Day-To-Day,Upper Body
 CHI,Patrick Kane,RW,IR,Lower Body
-CHI,Tyler Bertuzzi,LW,Day-To-Day,Illness
+CHI,Tyler Bertuzzi,LW,Out,Illness
 COL,Josh Manson,D,IR,Ankle
 COL,Martin Necas,C,Day-To-Day,Upper Body
 COL,Nathan MacKinnon,C,IR,Lower Body
@@ -60,11 +59,9 @@ NYR,Oliver Bjorkstrand,RW,IR,Upper Body
 OTT,Warren Foegele,LW,IR,Knee
 OTT,William Eklund,LW,IR,Ankle
 PHI,Nikita Grebenkin,RW,IR,Back
-PHI,Owen Tippett,RW,Day-To-Day,Lower Body
 PIT,Egor Chinakhov,RW,IR,Undisclosed
 PIT,Elmer Soderblom,LW,IR,Upper Body
 PIT,Nick Robertson,LW,IR,Lower Body
-PIT,Rickard Rakell,RW,Day-To-Day,Lower Body
 PIT,Ryan Graves,D,IR,Knee
 SEA,Berkly Catton,C,IR,Lower Body
 SEA,Bobby McMann,C,IR,Upper Body
@@ -100,7 +97,7 @@ UTA,John Marino,D,IR,Upper Body
 UTA,Logan Cooley,C,Out,Undisclosed
 UTA,Maveric Lamoureux,D,IR,Shoulder
 UTA,Michael Carcone,LW,IR,Upper Body
-UTA,Mikhail Sergachev,D,Out,Lower Body
+UTA,Mikhail Sergachev,D,IR,Lower Body
 UTA,Nate Schmidt,D,IR,Upper Body
 UTA,Nick Schmaltz,C,IR,Lower Body
 VAN,Brendan Gallagher,RW,IR,Lower Body
