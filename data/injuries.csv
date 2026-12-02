@@ -1,18 +1,17 @@
 team,player,pos,status,injury
 ANA,A.J. Greer,LW,IR,Upper Body
 ANA,Leo Carlsson,C,IR,Upper Body
-ANA,Roger McQueen,C,Out,Illness
+ANA,Roger McQueen,C,Day-To-Day,Illness
 BOS,Casey Mittelstadt,C,Day-To-Day,Lower Body
 BOS,David Pastrnak,RW,IR,Lower Body
 BOS,Elias Lindholm,C,IR,Wrist
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Undisclosed
 BUF,Tyson Kozak,C,IR,Undisclosed
-BUF,Zach Benson,LW,Out,Upper Body
+BUF,Zach Benson,LW,Day-To-Day,Upper Body
 CAR,Logan Stankoven,C,Day-To-Day,Lower Body
 CAR,Nikolaj Ehlers,LW,Day-To-Day,Lower Body
-CBJ,Denton Mateychuk,D,Day-To-Day,Concussion
-CGY,Brennan Othmann,LW,Out,Upper Body
+CGY,Brennan Othmann,LW,Day-To-Day,Upper Body
 CGY,Jonathan Huberdeau,LW,IR,Undisclosed
 CGY,Kevin Bahl,D,IR,Achilles
 CHI,Bowen Byram,D,IR,Upper Body
@@ -27,15 +26,15 @@ DAL,Kyle Capobianco,D,IR,Leg
 DAL,Lian Bichsel,D,IR,Lower Body
 DAL,Matt Duchene,C,IR,Abdomen
 DAL,Radek Faksa,C,Out,Lower Body
-DET,Mason Appleton,C,Out,Undisclosed
+DET,Mason Appleton,C,Day-To-Day,Undisclosed
 DET,Sam Montembeault,G,IR,Lower Body
 DET,Simon Edvinsson,D,IR,Contract Dispute
-DET,William Wallinder,D,Out,Upper Body
+DET,William Wallinder,D,Day-To-Day,Upper Body
 EDM,Alec Regula,D,IR,Undisclosed
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
 EDM,Mattias Janmark,C,IR,Undisclosed
-EDM,Zach Hyman,LW,Out,Impaired Vision
+EDM,Zach Hyman,LW,Day-To-Day,Impaired Vision
 FLA,Garnet Hathaway,RW,Out,Lower Body
 FLA,Jonah Gadjovich,LW,IR,Neck
 LAK,Erik Gustafsson,D,IR,Hand
@@ -84,7 +83,7 @@ TBL,Conor Geekie,C,IR,Shoulder
 TBL,Erik Cernak,D,Out,Illness
 TBL,Nikita Kucherov,RW,Out,Undisclosed
 TBL,Pontus Holmberg,RW,IR,Lower Body
-TBL,Victor Hedman,D,Out,Undisclosed
+TBL,Victor Hedman,D,IR,Undisclosed
 TOR,Cade Webber,D,IR,Elbow
 TOR,Chris Tanev,D,IR,Lower Body
 TOR,Cole McWard,D,IR,Lower Body
@@ -102,14 +101,14 @@ UTA,Mikhail Sergachev,D,IR,Lower Body
 UTA,Nate Schmidt,D,IR,Upper Body
 UTA,Nick Schmaltz,C,IR,Lower Body
 VAN,Brendan Gallagher,RW,IR,Lower Body
-VAN,Elias N. Pettersson,D,Out,Upper Body
+VAN,Elias N. Pettersson,D,Day-To-Day,Upper Body
 VAN,Elias Pettersson,C,IR,Upper Body
 VAN,Filip Chytil,C,IR,Upper Body
 VAN,Guillaume Brisebois,D,IR,Undisclosed
 VAN,Mackenzie MacEachern,LW,IR,Undisclosed
 VAN,Thatcher Demko,G,IR,Hip
-VAN,Zeev Buium,D,Out,Lower Body
-VGK,Mark Stone,RW,Out,Upper Body
+VAN,Zeev Buium,D,Day-To-Day,Lower Body
+VGK,Mark Stone,RW,Day-To-Day,Upper Body
 VGK,Trevor Connelly,LW,Day-To-Day,Lower Body
 WPG,Dylan DeMelo,D,IR,Lower Body
 WPG,Isak Rosen,RW,IR,Upper Body
