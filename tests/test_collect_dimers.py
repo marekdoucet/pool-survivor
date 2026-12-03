@@ -8,28 +8,43 @@ import collect_dimers as cd
 import collect_moneypuck as cm
 import collect_odds as co
 
-HTML = (Path(__file__).parent / "fixtures" / "dimers_schedule.htm").read_text(encoding="utf-8")
-BEFORE = dt.datetime(2026, 9, 29, 12, 0, tzinfo=dt.timezone.utc)
+HTML = (Path(__file__).parent / "fixtures" / "dimers_predictions.htm").read_text(encoding="utf-8")
+BEFORE = dt.datetime(2026, 12, 3, 12, 0, tzinfo=dt.timezone.utc)
 
 
 def test_parse_real_page():
     games = cd.parse_page(HTML, now=BEFORE)
-    assert len(games) == 5
-    pa, ph = games[("2026-09-29", "FLA", "CAR")]
+    assert len(games) == 12
+    # Visiteur puis local, comme au calendrier LNH : FLA @ TOR
+    pa, ph = games[("2026-12-03", "FLA", "TOR")]
     assert pa + ph == pytest.approx(1)
-    assert ph == pytest.approx(0.5792, abs=1e-3)
-    # 02 h 30 UTC le 30 = 22 h 30 HE le 29 : reste au 29 septembre
-    assert {g for g, _a, _h in games} == {"2026-09-29"}
+    assert pa == pytest.approx(0.559, abs=1e-3)
+    # Codes Dimers LA, NJ et SJ : on passe par le surnom
+    assert {("SJS", "NYR"), ("NJD", "OTT"), ("MIN", "LAK")} <= {(a, h) for _g, a, h in games}
+    # 03 h UTC le 4 = 22 h HE le 3 : reste au 3 décembre
+    assert {g for g, _a, _h in games} == {"2026-12-03"}
 
 
 def test_started_games_skipped():
-    after_first = dt.datetime(2026, 9, 29, 22, 0, tzinfo=dt.timezone.utc)
-    assert len(cd.parse_page(HTML, now=after_first)) == 4
+    # Les 5 matchs de 00 h UTC sont commencés, il reste les 7 de 00 h 30 et plus tard
+    after_first = dt.datetime(2026, 12, 4, 0, 10, tzinfo=dt.timezone.utc)
+    assert len(cd.parse_page(HTML, now=after_first)) == 7
 
 
-def test_page_without_state_is_an_error():
+def test_page_without_predictions_is_an_error():
     with pytest.raises(cd.DimersError):
         cd.parse_page("<html>maintenance</html>")
+
+
+def test_day_without_games_is_not_an_error():
+    assert cd.parse_page('<div class="predictions"></div>', now=BEFORE) == {}
+
+
+def test_swapped_order_is_an_error():
+    # Lien « visiteur_local » au lieu de « local_visiteur » : on refuse
+    inverse = HTML.replace("2026_66_tor_fla", "2026_66_fla_tor")
+    with pytest.raises(cd.DimersError, match="ordre"):
+        cd.parse_page(inverse, now=BEFORE)
 
 
 def test_consensus_three_sources_renormalized(tmp_path):
