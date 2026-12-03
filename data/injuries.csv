@@ -9,7 +9,9 @@ BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Undisclosed
 BUF,Tyson Kozak,C,IR,Undisclosed
 BUF,Zach Benson,LW,Day-To-Day,Upper Body
-CAR,Nikolaj Ehlers,LW,Day-To-Day,Lower Body
+CAR,Andrei Svechnikov,LW,Day-To-Day,Undisclosed
+CAR,Nikolaj Ehlers,LW,Out,Lower Body
+CAR,Taylor Hall,LW,Day-To-Day,Undisclosed
 CBJ,Denton Mateychuk,D,Out,Concussion
 CGY,Brennan Othmann,LW,Day-To-Day,Upper Body
 CGY,Jonathan Huberdeau,LW,IR,Undisclosed
@@ -17,8 +19,9 @@ CGY,Kevin Bahl,D,IR,Achilles
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 CHI,Patrick Kane,RW,IR,Lower Body
-CHI,Tyler Bertuzzi,LW,Day-To-Day,Illness
+COL,Fedor Svechkov,C,Out,Lower Body
 COL,Josh Manson,D,IR,Ankle
+COL,Mackenzie Blackwood,G,Day-To-Day,Undisclosed
 COL,Martin Necas,C,Out,Upper Body
 COL,Nathan MacKinnon,C,IR,Lower Body
 COL,Zachary L'Heureux,LW,IR,Upper Body
@@ -26,10 +29,10 @@ DAL,Kyle Capobianco,D,IR,Leg
 DAL,Lian Bichsel,D,IR,Lower Body
 DAL,Matt Duchene,C,IR,Abdomen
 DAL,Radek Faksa,C,IR,Lower Body
-DET,Mason Appleton,C,Day-To-Day,Undisclosed
+DET,Mason Appleton,C,Out,Undisclosed
 DET,Sam Montembeault,G,IR,Lower Body
 DET,Simon Edvinsson,D,IR,Contract Dispute
-DET,William Wallinder,D,Day-To-Day,Upper Body
+DET,William Wallinder,D,Out,Upper Body
 EDM,Alec Regula,D,IR,Undisclosed
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
@@ -39,9 +42,8 @@ FLA,Garnet Hathaway,RW,Out,Lower Body
 FLA,Jonah Gadjovich,LW,IR,Neck
 LAK,Erik Gustafsson,D,IR,Hand
 LAK,Jakub Dvorak,D,IR,Upper Body
-MIN,Danila Yurov,RW,Out,Upper Body
+MIN,Danila Yurov,RW,IR,Upper Body
 MIN,Olli Maatta,D,IR,Upper Body
-MIN,Quinn Hughes,D,IR,Upper Body
 NJD,Anthony Mantha,RW,IR,Neck
 NJD,Brenden Dillon,D,Suspension,Suspension
 NJD,Jesper Bratt,LW,Out,Upper Body
@@ -57,7 +59,6 @@ NYR,Gabe Perreault,RW,IR,Lower Body
 NYR,Igor Shesterkin,G,IR,Knee
 NYR,Joe Veleno,C,IR,Lower Body
 NYR,Oliver Bjorkstrand,RW,IR,Upper Body
-OTT,Warren Foegele,LW,IR,Knee
 OTT,William Eklund,LW,IR,Ankle
 PHI,Nikita Grebenkin,RW,IR,Back
 PIT,Connor Dewar,C,Day-To-Day,Lower Body
@@ -107,7 +108,7 @@ VAN,Filip Chytil,C,IR,Upper Body
 VAN,Guillaume Brisebois,D,IR,Undisclosed
 VAN,Mackenzie MacEachern,LW,IR,Undisclosed
 VAN,Thatcher Demko,G,IR,Hip
-VAN,Zeev Buium,D,Day-To-Day,Lower Body
+VAN,Zeev Buium,D,Out,Lower Body
 VGK,Mark Stone,RW,Day-To-Day,Upper Body
 VGK,Trevor Connelly,LW,Day-To-Day,Lower Body
 WPG,Dylan DeMelo,D,IR,Lower Body
