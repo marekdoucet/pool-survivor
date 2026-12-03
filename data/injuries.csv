@@ -60,11 +60,12 @@ NYR,Oliver Bjorkstrand,RW,IR,Upper Body
 OTT,Warren Foegele,LW,IR,Knee
 OTT,William Eklund,LW,IR,Ankle
 PHI,Nikita Grebenkin,RW,IR,Back
+PIT,Connor Dewar,C,Day-To-Day,Lower Body
 PIT,Egor Chinakhov,RW,IR,Undisclosed
 PIT,Elmer Soderblom,LW,IR,Upper Body
 PIT,Nick Robertson,LW,IR,Lower Body
 PIT,Ryan Graves,D,IR,Knee
-SEA,Berkly Catton,C,IR,Lower Body
+SEA,Berkly Catton,C,IR,Knee
 SEA,Bobby McMann,C,IR,Upper Body
 SEA,Jake O'Brien,C,IR,Lower Body
 SEA,Jared McCann,LW,IR,Lower Body
@@ -74,15 +75,15 @@ SJS,Kiefer Sherwood,LW,IR,Upper Body
 SJS,Kyle Keyser,G,IR,Upper Body
 SJS,Quentin Musty,LW,IR,Upper Body
 STL,Dillon Dube,C,IR,Neck
-STL,Pavel Buchnevich,LW,Day-To-Day,Chest
 STL,Torey Krug,D,IR,Ankle
 STL,Tyler Tucker,D,IR,Knee
-TBL,Anthony Cirelli,C,Day-To-Day,Undisclosed
+TBL,Anthony Cirelli,C,Out,Undisclosed
 TBL,Brandon Hagel,LW,Out,Lower Body
 TBL,Conor Geekie,C,IR,Shoulder
-TBL,Erik Cernak,D,Out,Illness
+TBL,Erik Cernak,D,IR,Illness
 TBL,Nikita Kucherov,RW,Out,Undisclosed
 TBL,Pontus Holmberg,RW,IR,Lower Body
+TBL,Sam O'Reilly,RW,Day-To-Day,Undisclosed
 TBL,Victor Hedman,D,IR,Undisclosed
 TOR,Cade Webber,D,IR,Elbow
 TOR,Chris Tanev,D,IR,Lower Body
@@ -92,9 +93,8 @@ TOR,Marshall Rifai,D,IR,Lower Body
 TOR,Max Domi,C,IR,Back
 TOR,Miles Wood,LW,IR,Undisclosed
 TOR,William Villeneuve,D,IR,Knee
-UTA,Daniil But,LW,Day-To-Day,Undisclosed
+UTA,Daniil But,LW,Out,Undisclosed
 UTA,John Marino,D,IR,Upper Body
-UTA,Logan Cooley,C,Day-To-Day,Undisclosed
 UTA,Maveric Lamoureux,D,IR,Shoulder
 UTA,Michael Carcone,LW,IR,Upper Body
 UTA,Mikhail Sergachev,D,IR,Lower Body
