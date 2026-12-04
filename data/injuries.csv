@@ -27,7 +27,7 @@ DAL,Lian Bichsel,D,IR,Lower Body
 DAL,Matt Duchene,C,IR,Abdomen
 DAL,Radek Faksa,C,IR,Lower Body
 DET,Mason Appleton,C,Day-To-Day,Undisclosed
-DET,Michael Rasmussen,C,Day-To-Day,Lower Body
+DET,Michael Rasmussen,C,Out,Lower Body
 DET,Sam Montembeault,G,IR,Lower Body
 DET,Simon Edvinsson,D,IR,Not Injury Related
 DET,William Wallinder,D,Day-To-Day,Upper Body
@@ -44,13 +44,13 @@ MIN,Danila Yurov,RW,IR,Upper Body
 MIN,Olli Maatta,D,IR,Upper Body
 NJD,Amadeus Lombardi,C,Out,Head
 NJD,Anthony Mantha,RW,IR,Neck
-NJD,Brenden Dillon,D,Day-To-Day,Suspension
-NJD,Jesper Bratt,LW,Out,Face
+NJD,Jesper Bratt,LW,IR,Face
 NJD,Johnathan Kovacevic,D,IR,Ankle
 NYI,Alexander Romanov,D,IR,Knee
 NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Kyle Palmieri,C,IR,Knee
 NYI,Ryan Pulock,D,Out,Shoulder
+NYR,Adam Fox,D,Day-To-Day,Upper Body
 NYR,Adam Sykora,LW,IR,Lower Body
 NYR,Aidan Thompson,C,IR,Undisclosed
 NYR,Alberts Smits,D,IR,Upper Body
@@ -61,14 +61,12 @@ NYR,Oliver Bjorkstrand,RW,IR,Upper Body
 NYR,Pavel Dorofeyev,RW,Day-To-Day,Lower Body
 OTT,William Eklund,LW,IR,Ankle
 PHI,Nikita Grebenkin,RW,IR,Back
-PIT,Connor Dewar,C,Day-To-Day,Lower Body
 PIT,Egor Chinakhov,RW,IR,Undisclosed
 PIT,Elmer Soderblom,LW,IR,Upper Body
 PIT,Nick Robertson,LW,IR,Lower Body
 PIT,Ryan Graves,D,IR,Knee
 SEA,Berkly Catton,C,IR,Knee
 SEA,Bobby McMann,C,IR,Upper Body
-SEA,Jake O'Brien,C,IR,Lower Body
 SEA,Jared McCann,LW,IR,Lower Body
 SEA,Philipp Grubauer,G,IR,Upper Body
 SJS,Igor Chernyshov,LW,IR,Upper Body
