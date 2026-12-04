@@ -8,16 +8,16 @@ BOS,Elias Lindholm,C,IR,Wrist
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Undisclosed
 BUF,Tyson Kozak,C,IR,Undisclosed
-CAR,Andrei Svechnikov,LW,Out,Lower Body
-CAR,Nikolaj Ehlers,LW,Out,Lower Body
-CBJ,Denton Mateychuk,D,Out,Concussion
-CGY,Brennan Othmann,LW,Out,Upper Body
+CAR,Andrei Svechnikov,LW,Day-To-Day,Lower Body
+CAR,Nikolaj Ehlers,LW,Day-To-Day,Lower Body
+CBJ,Denton Mateychuk,D,Day-To-Day,Concussion
+CGY,Brennan Othmann,LW,Day-To-Day,Upper Body
 CGY,Jonathan Huberdeau,LW,IR,Undisclosed
 CGY,Kevin Bahl,D,IR,Achilles
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 CHI,Patrick Kane,RW,IR,Lower Body
-COL,Fedor Svechkov,C,Out,Lower Body
+COL,Fedor Svechkov,C,Day-To-Day,Lower Body
 COL,Josh Manson,D,IR,Ankle
 COL,Martin Necas,C,Out,Upper Body
 COL,Nathan MacKinnon,C,IR,Lower Body
@@ -26,11 +26,11 @@ DAL,Kyle Capobianco,D,IR,Leg
 DAL,Lian Bichsel,D,IR,Lower Body
 DAL,Matt Duchene,C,IR,Abdomen
 DAL,Radek Faksa,C,IR,Lower Body
-DET,Mason Appleton,C,Out,Undisclosed
+DET,Mason Appleton,C,Day-To-Day,Undisclosed
 DET,Michael Rasmussen,C,Day-To-Day,Lower Body
 DET,Sam Montembeault,G,IR,Lower Body
 DET,Simon Edvinsson,D,IR,Not Injury Related
-DET,William Wallinder,D,Out,Upper Body
+DET,William Wallinder,D,Day-To-Day,Upper Body
 EDM,Alec Regula,D,IR,Undisclosed
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
@@ -44,7 +44,7 @@ MIN,Danila Yurov,RW,IR,Upper Body
 MIN,Olli Maatta,D,IR,Upper Body
 NJD,Amadeus Lombardi,C,Out,Head
 NJD,Anthony Mantha,RW,IR,Neck
-NJD,Brenden Dillon,D,Suspension,Suspension
+NJD,Brenden Dillon,D,Day-To-Day,Suspension
 NJD,Jesper Bratt,LW,Out,Face
 NJD,Johnathan Kovacevic,D,IR,Ankle
 NYI,Alexander Romanov,D,IR,Knee
@@ -58,7 +58,7 @@ NYR,Gabe Perreault,RW,IR,Lower Body
 NYR,Igor Shesterkin,G,IR,Knee
 NYR,Joe Veleno,C,IR,Lower Body
 NYR,Oliver Bjorkstrand,RW,IR,Upper Body
-NYR,Pavel Dorofeyev,RW,Out,Lower Body
+NYR,Pavel Dorofeyev,RW,Day-To-Day,Lower Body
 OTT,William Eklund,LW,IR,Ankle
 PHI,Nikita Grebenkin,RW,IR,Back
 PIT,Connor Dewar,C,Day-To-Day,Lower Body
@@ -95,7 +95,7 @@ TOR,Max Domi,C,IR,Back
 TOR,Miles Wood,LW,IR,Undisclosed
 TOR,William Villeneuve,D,IR,Knee
 UTA,John Marino,D,IR,Upper Body
-UTA,Kailer Yamamoto,RW,Out,Illness
+UTA,Kailer Yamamoto,RW,Day-To-Day,Illness
 UTA,Maveric Lamoureux,D,IR,Shoulder
 UTA,Michael Carcone,LW,IR,Upper Body
 UTA,Mikhail Sergachev,D,IR,Lower Body
@@ -109,6 +109,7 @@ VAN,Guillaume Brisebois,D,IR,Undisclosed
 VAN,Mackenzie MacEachern,LW,IR,Undisclosed
 VAN,Thatcher Demko,G,IR,Hip
 VAN,Zeev Buium,D,Out,Lower Body
+VGK,Mark Stone,RW,Day-To-Day,Upper Body
 WPG,Dylan DeMelo,D,IR,Lower Body
 WPG,Isak Rosen,RW,IR,Upper Body
 WPG,Nick Bjugstad,C,IR,Pectoral
