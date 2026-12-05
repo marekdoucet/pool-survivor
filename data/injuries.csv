@@ -1,6 +1,6 @@
 team,player,pos,status,injury
 ANA,A.J. Greer,LW,IR,Upper Body
-ANA,Roger McQueen,C,Day-To-Day,Illness
+ANA,Roger McQueen,C,Out,Illness
 BOS,Casey Mittelstadt,C,Day-To-Day,Lower Body
 BOS,David Pastrnak,RW,IR,Lower Body
 BOS,Elias Lindholm,C,IR,Wrist
@@ -16,6 +16,7 @@ CGY,Jonathan Huberdeau,LW,IR,Undisclosed
 CGY,Kevin Bahl,D,IR,Achilles
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
+CHI,Kevin Korchinski,D,Day-To-Day,Undisclosed
 CHI,Patrick Kane,RW,IR,Lower Body
 COL,Fedor Svechkov,C,Day-To-Day,Lower Body
 COL,Josh Manson,D,IR,Ankle
