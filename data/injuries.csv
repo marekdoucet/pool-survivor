@@ -1,6 +1,5 @@
 team,player,pos,status,injury
 ANA,A.J. Greer,LW,IR,Upper Body
-ANA,Roger McQueen,C,Out,Illness
 BOS,Casey Mittelstadt,C,Day-To-Day,Lower Body
 BOS,David Pastrnak,RW,IR,Lower Body
 BOS,Elias Lindholm,C,IR,Wrist
@@ -8,8 +7,8 @@ BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,Out,Lower Body
 BUF,Noah Ostlund,C,IR,Undisclosed
 BUF,Tyson Kozak,C,IR,Undisclosed
-CAR,Andrei Svechnikov,LW,Day-To-Day,Lower Body
-CAR,Nikolaj Ehlers,LW,Day-To-Day,Lower Body
+CAR,Andrei Svechnikov,LW,Out,Lower Body
+CAR,Nikolaj Ehlers,LW,Out,Lower Body
 CBJ,Denton Mateychuk,D,Day-To-Day,Concussion
 CGY,Brennan Othmann,LW,Day-To-Day,Upper Body
 CGY,Jonathan Huberdeau,LW,IR,Undisclosed
@@ -36,7 +35,7 @@ EDM,Alec Regula,D,IR,Undisclosed
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
 EDM,Mattias Janmark,C,IR,Undisclosed
-EDM,Zach Hyman,LW,Out,Impaired Vision
+EDM,Zach Hyman,LW,IR,Impaired Vision
 FLA,Garnet Hathaway,RW,Out,Lower Body
 FLA,Jonah Gadjovich,LW,IR,Neck
 LAK,Erik Gustafsson,D,IR,Hand
@@ -74,11 +73,11 @@ SJS,Igor Chernyshov,LW,IR,Upper Body
 SJS,Kyle Keyser,G,IR,Upper Body
 SJS,Quentin Musty,LW,IR,Upper Body
 STL,Dillon Dube,C,IR,Neck
-STL,Pavel Buchnevich,LW,Out,Upper Body
+STL,Pavel Buchnevich,LW,Day-To-Day,Upper Body
 STL,Torey Krug,D,IR,Ankle
 STL,Tyler Tucker,D,IR,Knee
 TBL,Anthony Cirelli,C,Day-To-Day,Undisclosed
-TBL,Brandon Hagel,LW,Day-To-Day,Lower Body
+TBL,Brandon Hagel,LW,IR,Lower Body
 TBL,Conor Geekie,C,IR,Shoulder
 TBL,Erik Cernak,D,IR,Illness
 TBL,Nikita Kucherov,RW,Day-To-Day,Undisclosed
