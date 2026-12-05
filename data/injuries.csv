@@ -1,7 +1,5 @@
 team,player,pos,status,injury
 ANA,A.J. Greer,LW,IR,Upper Body
-BOS,Casey Mittelstadt,C,Day-To-Day,Lower Body
-BOS,David Pastrnak,RW,IR,Lower Body
 BOS,Elias Lindholm,C,IR,Wrist
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,Out,Lower Body
@@ -9,7 +7,6 @@ BUF,Noah Ostlund,C,IR,Undisclosed
 BUF,Tyson Kozak,C,IR,Undisclosed
 CAR,Andrei Svechnikov,LW,Out,Lower Body
 CAR,Nikolaj Ehlers,LW,Out,Lower Body
-CBJ,Denton Mateychuk,D,Day-To-Day,Concussion
 CGY,Brennan Othmann,LW,Day-To-Day,Upper Body
 CGY,Jonathan Huberdeau,LW,IR,Undisclosed
 CGY,Kevin Bahl,D,IR,Achilles
@@ -30,7 +27,7 @@ DET,Mason Appleton,C,IR,Undisclosed
 DET,Michael Rasmussen,C,Out,Lower Body
 DET,Sam Montembeault,G,IR,Lower Body
 DET,Simon Edvinsson,D,IR,Not Injury Related
-DET,William Wallinder,D,Day-To-Day,Upper Body
+DET,William Wallinder,D,Out,Upper Body
 EDM,Alec Regula,D,IR,Undisclosed
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
@@ -61,6 +58,7 @@ NYR,Oliver Bjorkstrand,RW,IR,Upper Body
 NYR,Pavel Dorofeyev,RW,Day-To-Day,Lower Body
 OTT,William Eklund,LW,IR,Ankle
 PHI,Nikita Grebenkin,RW,IR,Back
+PHI,Noel Acciari,C,Out,Undisclosed
 PIT,Egor Chinakhov,RW,IR,Undisclosed
 PIT,Elmer Soderblom,LW,IR,Upper Body
 PIT,Nick Robertson,LW,IR,Lower Body
@@ -76,18 +74,19 @@ STL,Dillon Dube,C,IR,Neck
 STL,Pavel Buchnevich,LW,Day-To-Day,Upper Body
 STL,Torey Krug,D,IR,Ankle
 STL,Tyler Tucker,D,IR,Knee
-TBL,Anthony Cirelli,C,Day-To-Day,Undisclosed
+TBL,Anthony Cirelli,C,Out,Undisclosed
 TBL,Brandon Hagel,LW,IR,Lower Body
 TBL,Conor Geekie,C,IR,Shoulder
 TBL,Erik Cernak,D,IR,Illness
-TBL,Nikita Kucherov,RW,Day-To-Day,Undisclosed
+TBL,Nikita Kucherov,RW,Out,Undisclosed
 TBL,Pontus Holmberg,RW,IR,Lower Body
-TBL,Sam O'Reilly,RW,Day-To-Day,Undisclosed
+TBL,Sam O'Reilly,RW,Out,Undisclosed
 TBL,Victor Hedman,D,IR,Undisclosed
 TOR,Cade Webber,D,IR,Elbow
 TOR,Chris Tanev,D,IR,Lower Body
 TOR,Cole McWard,D,IR,Lower Body
 TOR,Elvis Merzlikins,G,IR,Shoulder
+TOR,Gavin McKenna,LW,Day-To-Day,Undisclosed
 TOR,Marshall Rifai,D,IR,Lower Body
 TOR,Max Domi,C,IR,Back
 TOR,Miles Wood,LW,IR,Undisclosed
