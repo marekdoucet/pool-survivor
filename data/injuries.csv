@@ -7,7 +7,7 @@ BUF,Noah Ostlund,C,IR,Undisclosed
 BUF,Tyson Kozak,C,IR,Undisclosed
 CAR,Andrei Svechnikov,LW,Out,Lower Body
 CAR,Nikolaj Ehlers,LW,Out,Lower Body
-CGY,Brennan Othmann,LW,Day-To-Day,Upper Body
+CGY,Brennan Othmann,LW,Out,Upper Body
 CGY,Jonathan Huberdeau,LW,IR,Undisclosed
 CGY,Kevin Bahl,D,IR,Achilles
 CHI,Bowen Byram,D,IR,Upper Body
@@ -39,7 +39,7 @@ LAK,Erik Gustafsson,D,IR,Hand
 LAK,Jakub Dvorak,D,IR,Upper Body
 MIN,Danila Yurov,RW,IR,Upper Body
 MIN,Olli Maatta,D,IR,Upper Body
-NJD,Amadeus Lombardi,C,Out,Head
+NJD,Amadeus Lombardi,C,Out,Concussion
 NJD,Anthony Mantha,RW,IR,Neck
 NJD,Jesper Bratt,LW,IR,Face
 NJD,Johnathan Kovacevic,D,IR,Ankle
@@ -55,7 +55,7 @@ NYR,Gabe Perreault,RW,IR,Lower Body
 NYR,Igor Shesterkin,G,IR,Knee
 NYR,Joe Veleno,C,IR,Lower Body
 NYR,Oliver Bjorkstrand,RW,IR,Upper Body
-NYR,Pavel Dorofeyev,RW,Day-To-Day,Lower Body
+NYR,Pavel Dorofeyev,RW,IR,Lower Body
 OTT,William Eklund,LW,IR,Ankle
 PHI,Nikita Grebenkin,RW,IR,Back
 PHI,Noel Acciari,C,Out,Undisclosed
@@ -107,7 +107,6 @@ VAN,Thatcher Demko,G,IR,Hip
 VAN,Zeev Buium,D,Out,Lower Body
 VGK,Mark Stone,RW,Out,Upper Body
 WPG,Dylan DeMelo,D,IR,Lower Body
-WPG,Isak Rosen,RW,IR,Upper Body
 WPG,Nick Bjugstad,C,IR,Pectoral
 WPG,Vladislav Namestnikov,C,IR,Lower Body
 WSH,Jakob Chychrun,D,IR,Upper Body
