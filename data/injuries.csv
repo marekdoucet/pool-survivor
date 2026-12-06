@@ -1,5 +1,4 @@
 team,player,pos,status,injury
-ANA,A.J. Greer,LW,IR,Upper Body
 BOS,Elias Lindholm,C,IR,Wrist
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,IR,Lower Body
@@ -67,6 +66,7 @@ PHI,Nikita Grebenkin,RW,IR,Back
 PHI,Noel Acciari,C,Day-To-Day,Undisclosed
 PIT,Egor Chinakhov,RW,IR,Undisclosed
 PIT,Elmer Soderblom,LW,IR,Upper Body
+PIT,Hendrix Lapierre,C,Out,Undisclosed
 PIT,Nick Robertson,LW,IR,Lower Body
 PIT,Ryan Graves,D,IR,Knee
 SEA,Berkly Catton,C,IR,Knee
@@ -75,6 +75,7 @@ SEA,Jared McCann,LW,IR,Lower Body
 SEA,Philipp Grubauer,G,IR,Upper Body
 SJS,Igor Chernyshov,LW,IR,Upper Body
 SJS,Kyle Keyser,G,IR,Upper Body
+SJS,Mason Marchment,LW,Out,Lower Body
 SJS,Quentin Musty,LW,IR,Upper Body
 STL,Dillon Dube,C,IR,Neck
 STL,Pavel Buchnevich,LW,Day-To-Day,Upper Body
