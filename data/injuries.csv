@@ -26,7 +26,6 @@ DAL,Radek Faksa,C,IR,Lower Body
 DET,Mason Appleton,C,IR,Undisclosed
 DET,Michael Rasmussen,C,Day-To-Day,Lower Body
 DET,Sam Montembeault,G,IR,Lower Body
-DET,Simon Edvinsson,D,IR,Not Injury Related
 DET,William Wallinder,D,Day-To-Day,Upper Body
 EDM,Alec Regula,D,IR,Undisclosed
 EDM,Filip Hallander,C,IR,Knee
@@ -44,7 +43,7 @@ NJD,Anthony Mantha,RW,IR,Neck
 NJD,Brett Pesce,D,Day-To-Day,Neck
 NJD,Jesper Bratt,LW,IR,Face
 NJD,Johnathan Kovacevic,D,IR,Ankle
-NSH,Nino Niederreiter,RW,Day-To-Day,Not Injury Related
+NSH,Nino Niederreiter,RW,Out,Not Injury Related
 NYI,Alexander Romanov,D,IR,Knee
 NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Kyle Palmieri,C,IR,Knee
@@ -59,7 +58,7 @@ NYR,Igor Shesterkin,G,IR,Knee
 NYR,Joe Veleno,C,IR,Lower Body
 NYR,Oliver Bjorkstrand,RW,IR,Upper Body
 NYR,Pavel Dorofeyev,RW,IR,Lower Body
-OTT,Warren Foegele,LW,Out,Upper Body
+OTT,Warren Foegele,LW,Out,Jaw
 OTT,William Eklund,LW,IR,Ankle
 PHI,Dan Vladar,G,IR,Lower Body
 PHI,Nikita Grebenkin,RW,IR,Back
@@ -78,7 +77,7 @@ SJS,Kyle Keyser,G,IR,Upper Body
 SJS,Mason Marchment,LW,Out,Lower Body
 SJS,Quentin Musty,LW,IR,Upper Body
 STL,Dillon Dube,C,IR,Neck
-STL,Pavel Buchnevich,LW,Day-To-Day,Upper Body
+STL,Pavel Buchnevich,LW,Out,Upper Body
 STL,Torey Krug,D,IR,Ankle
 STL,Tyler Tucker,D,IR,Knee
 TBL,Anthony Cirelli,C,Day-To-Day,Lower Body
