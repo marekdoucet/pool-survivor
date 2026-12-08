@@ -6,7 +6,7 @@ BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Undisclosed
 BUF,Tyson Kozak,C,IR,Undisclosed
-CAR,Andrei Svechnikov,LW,Day-To-Day,Lower Body
+CAR,Andrei Svechnikov,LW,Day-To-Day,day-to-day
 CAR,Nikolaj Ehlers,LW,Day-To-Day,Lower Body
 CGY,Brennan Othmann,LW,IR,Upper Body
 CGY,Jonathan Huberdeau,LW,IR,Undisclosed
@@ -15,7 +15,6 @@ CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 CHI,Kevin Korchinski,D,IR,Upper Body
 CHI,Patrick Kane,RW,IR,Lower Body
-CHI,Ryan Greene,C,Day-To-Day,Illness
 COL,Fedor Svechkov,C,Day-To-Day,Lower Body
 COL,Josh Manson,D,IR,Ankle
 COL,Mackenzie Blackwood,G,Out,Ankle
@@ -58,6 +57,7 @@ NYR,Eeli Tolvanen,RW,IR,Lower Body
 NYR,Gabe Perreault,RW,IR,Lower Body
 NYR,Igor Shesterkin,G,IR,Knee
 NYR,Joe Veleno,C,IR,Lower Body
+NYR,Mika Zibanejad,C,IR,Personal
 NYR,Oliver Bjorkstrand,RW,IR,Upper Body
 NYR,Pavel Dorofeyev,RW,IR,Lower Body
 OTT,Artem Zub,D,Out,Personal
@@ -71,7 +71,6 @@ PIT,Hendrix Lapierre,C,Day-To-Day,Lower Body
 PIT,Nick Robertson,LW,IR,Lower Body
 PIT,Ryan Graves,D,IR,Knee
 SEA,Berkly Catton,C,IR,Knee
-SEA,Bobby McMann,C,IR,Upper Body
 SEA,Jared McCann,LW,IR,Lower Body
 SEA,Philipp Grubauer,G,IR,Upper Body
 SJS,Igor Chernyshov,LW,IR,Upper Body
@@ -100,7 +99,7 @@ TOR,Miles Wood,LW,IR,Undisclosed
 TOR,Oliver Ekman-Larsson,D,Day-To-Day,Upper Body
 TOR,William Villeneuve,D,IR,Knee
 UTA,John Marino,D,IR,Upper Body
-UTA,Kailer Yamamoto,RW,Day-To-Day,Illness
+UTA,Kailer Yamamoto,RW,Day-To-Day,Undisclosed
 UTA,Maveric Lamoureux,D,IR,Shoulder
 UTA,Michael Carcone,LW,IR,Upper Body
 UTA,Mikhail Sergachev,D,IR,Lower Body
