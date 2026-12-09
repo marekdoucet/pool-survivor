@@ -1,12 +1,13 @@
 team,player,pos,status,injury
-ANA,Tim Washe,C,Day-To-Day,Leg
+ANA,Tim Washe,C,Out,Hamstring
 BOS,Elias Lindholm,C,IR,Wrist
 BUF,Josh Norris,C,Day-To-Day,Illness
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Undisclosed
 BUF,Tyson Kozak,C,IR,Undisclosed
-CAR,Nikolaj Ehlers,LW,Out,Lower Body
+CAR,Nikolaj Ehlers,LW,Day-To-Day,Lower Body
+CAR,William Carrier,LW,Day-To-Day,Undisclosed
 CGY,Brennan Othmann,LW,IR,Upper Body
 CGY,Jonathan Huberdeau,LW,IR,Undisclosed
 CGY,Kevin Bahl,D,IR,Achilles
@@ -14,7 +15,7 @@ CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 CHI,Kevin Korchinski,D,IR,Upper Body
 CHI,Patrick Kane,RW,IR,Lower Body
-COL,Fedor Svechkov,C,Day-To-Day,Lower Body
+COL,Fedor Svechkov,C,Out,Lower Body
 COL,Josh Manson,D,IR,Ankle
 COL,Mackenzie Blackwood,G,Out,Ankle
 COL,Nathan MacKinnon,C,IR,Lower Body
@@ -33,6 +34,7 @@ EDM,Mattias Janmark,C,IR,Undisclosed
 EDM,Zach Hyman,LW,IR,Impaired Vision
 FLA,Garnet Hathaway,RW,Out,Lower Body
 FLA,Jonah Gadjovich,LW,IR,Neck
+FLA,Lars Eller,C,Day-To-Day,Undisclosed
 LAK,Erik Gustafsson,D,IR,Hand
 MIN,Danila Yurov,RW,IR,Upper Body
 MIN,Olli Maatta,D,IR,Upper Body
@@ -44,6 +46,7 @@ NJD,Cody Glass,C,Out,Lower Body
 NJD,Evan Rodrigues,C,Day-To-Day,Illness
 NJD,Jesper Bratt,LW,IR,Face
 NJD,Johnathan Kovacevic,D,IR,Ankle
+NSH,Mavrik Bourque,C,Day-To-Day,Upper Body
 NYI,Alexander Romanov,D,IR,Knee
 NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Kyle Palmieri,C,IR,Knee
@@ -64,13 +67,14 @@ OTT,Warren Foegele,LW,IR,Jaw
 OTT,William Eklund,LW,IR,Ankle
 PHI,Dan Vladar,G,IR,Lower Body
 PHI,Nikita Grebenkin,RW,IR,Back
+PHI,Porter Martone,RW,Day-To-Day,Illness
 PIT,Egor Chinakhov,RW,IR,Undisclosed
 PIT,Elmer Soderblom,LW,IR,Upper Body
-PIT,Hendrix Lapierre,C,Day-To-Day,Lower Body
 PIT,Nick Robertson,LW,IR,Lower Body
 PIT,Ryan Graves,D,IR,Knee
 SEA,Berkly Catton,C,IR,Knee
 SEA,Jared McCann,LW,IR,Lower Body
+SEA,Mackie Samoskevich,RW,Day-To-Day,Upper Body
 SEA,Philipp Grubauer,G,IR,Upper Body
 SJS,Igor Chernyshov,LW,IR,Upper Body
 SJS,Kyle Keyser,G,IR,Upper Body
@@ -112,6 +116,7 @@ VAN,Jake DeBrusk,LW,Day-To-Day,Upper Body
 VAN,Mackenzie MacEachern,LW,IR,Undisclosed
 VAN,Thatcher Demko,G,IR,Hip
 VAN,Zeev Buium,D,IR,Lower Body
+WPG,Alex Iafallo,LW,Out,Undisclosed
 WPG,Dylan DeMelo,D,IR,Lower Body
 WPG,Nick Bjugstad,C,IR,Pectoral
 WSH,Jakob Chychrun,D,IR,Upper Body
