@@ -1,10 +1,9 @@
 team,player,pos,status,injury
-ANA,Jeff Malott,LW,Day-To-Day,Lower Body
+ANA,Jeff Malott,LW,IR,Lower Body
 ANA,Tim Washe,C,IR,Hamstring
 ANA,Troy Terry,RW,Out,Lower Body
-BOS,David Pastrnak,RW,IR,Lower Body
 BOS,Elias Lindholm,C,IR,Wrist
-BOS,Hampus Lindholm,D,Out,Upper Body
+BOS,Hampus Lindholm,D,IR,Upper Body
 BOS,Nikita Zadorov,D,IR,Forearm
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,IR,Lower Body
@@ -30,7 +29,7 @@ DET,Sam Montembeault,G,IR,Lower Body
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
 EDM,Mattias Janmark,C,IR,Undisclosed
-EDM,Trent Frederic,C,Day-To-Day,Undisclosed
+EDM,Trent Frederic,C,IR,Undisclosed
 EDM,Zach Hyman,LW,IR,Impaired Vision
 FLA,Jonah Gadjovich,LW,IR,Neck
 FLA,Matthew Tkachuk,LW,Day-To-Day,Upper Body
@@ -43,7 +42,6 @@ NYI,Alexander Romanov,D,IR,Knee
 NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Kyle Palmieri,C,IR,Knee
 NYI,Ryan Pulock,D,Out,Shoulder
-NYR,Adam Sykora,LW,IR,Lower Body
 NYR,Aidan Thompson,C,IR,Undisclosed
 NYR,Alberts Smits,D,IR,Upper Body
 NYR,Eeli Tolvanen,RW,IR,Lower Body
