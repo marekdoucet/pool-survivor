@@ -1,4 +1,5 @@
 team,player,pos,status,injury
+ANA,Jeff Malott,LW,Day-To-Day,Lower Body
 ANA,Tim Washe,C,IR,Hamstring
 ANA,Troy Terry,RW,Out,Lower Body
 BOS,David Pastrnak,RW,IR,Lower Body
@@ -25,7 +26,7 @@ DAL,Radek Faksa,C,IR,Lower Body
 DAL,Tyler Myers,D,Out,Lower Body
 DET,John Gibson,G,Day-To-Day,Undisclosed
 DET,Mason Appleton,C,IR,Undisclosed
-DET,Michael Rasmussen,C,Day-To-Day,Lower Body
+DET,Michael Rasmussen,C,Out,Lower Body
 DET,Sam Montembeault,G,IR,Lower Body
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
@@ -92,10 +93,10 @@ VAN,Guillaume Brisebois,D,IR,Undisclosed
 VAN,Jake DeBrusk,LW,IR,Upper Body
 VAN,Mackenzie MacEachern,LW,IR,Undisclosed
 VAN,Thatcher Demko,G,IR,Hip
-VAN,Tom Willander,D,Out,Undisclosed
+VAN,Tom Willander,D,Day-To-Day,Lower Body
 VAN,Zeev Buium,D,IR,Lower Body
 VGK,Brett Howden,C,IR,Arm
-VGK,Victor Olofsson,LW,Out,Undisclosed
+VGK,Victor Olofsson,LW,Day-To-Day,Undisclosed
 WPG,Dylan DeMelo,D,IR,Lower Body
 WPG,Nick Bjugstad,C,IR,Pectoral
 WSH,Jakob Chychrun,D,IR,Upper Body
