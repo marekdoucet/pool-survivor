@@ -21,8 +21,8 @@ COL,Trent Miner,G,Out,Lower Body
 DAL,Lian Bichsel,D,IR,Lower Body
 DAL,Matt Duchene,C,IR,Abdomen
 DAL,Radek Faksa,C,IR,Lower Body
-DAL,Tyler Myers,D,Out,Lower Body
-DET,John Gibson,G,Out,Undisclosed
+DAL,Tyler Myers,D,Day-To-Day,Lower Body
+DET,John Gibson,G,Day-To-Day,Undisclosed
 DET,Mason Appleton,C,IR,Undisclosed
 DET,Michael Rasmussen,C,Out,Lower Body
 DET,Nate Danielson,C,Day-To-Day,Upper Body
@@ -30,10 +30,12 @@ DET,Sam Montembeault,G,IR,Lower Body
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
 EDM,Mattias Janmark,C,IR,Undisclosed
+EDM,Shakir Mukhamadullin,D,Day-To-Day,Undisclosed
 EDM,Trent Frederic,C,IR,Undisclosed
 EDM,Zach Hyman,LW,IR,Impaired Vision
 FLA,Jonah Gadjovich,LW,IR,Neck
 FLA,Matthew Tkachuk,LW,Day-To-Day,Upper Body
+LAK,Darcy Kuemper,G,Day-To-Day,Undisclosed
 MIN,Kirill Kaprizov,LW,IR,Lower Body
 MIN,Yakov Trenin,C,IR,Lower Body
 NJD,Brett Pesce,D,IR,Neck
@@ -55,10 +57,11 @@ OTT,Warren Foegele,LW,IR,Jaw
 OTT,William Eklund,LW,IR,Ankle
 PHI,Dan Vladar,G,IR,Lower Body
 PHI,Nikita Grebenkin,RW,IR,Back
-PIT,Blake Lizotte,C,Out,Undisclosed
+PIT,Blake Lizotte,C,Day-To-Day,Undisclosed
 PIT,Egor Chinakhov,RW,IR,Lower Body
 PIT,Elmer Soderblom,LW,IR,Upper Body
 PIT,Owen Pickering,D,Out,Shoulder
+PIT,Rickard Rakell,RW,Day-To-Day,Upper Body
 PIT,Ryan Graves,D,IR,Knee
 PIT,Trevor van Riemsdyk,D,IR,Upper Body
 SEA,Berkly Catton,C,IR,Knee
@@ -67,9 +70,10 @@ SEA,Mackie Samoskevich,RW,IR,Upper Body
 SJS,Igor Chernyshov,LW,IR,Upper Body
 SJS,Quentin Musty,LW,IR,Upper Body
 STL,Dillon Dube,C,IR,Neck
+STL,Pavel Buchnevich,LW,Day-To-Day,Lower Body
 STL,Torey Krug,D,IR,Ankle
 STL,Tyler Tucker,D,IR,Knee
-TBL,Andrei Vasilevskiy,G,Out,Undisclosed
+TBL,Andrei Vasilevskiy,G,Day-To-Day,Undisclosed
 TBL,Brandon Hagel,LW,IR,Lower Body
 TBL,Conor Geekie,C,IR,Shoulder
 TBL,Emil Lilleberg,D,IR,Lower Body
