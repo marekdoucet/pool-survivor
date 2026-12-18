@@ -22,7 +22,7 @@ DAL,Lian Bichsel,D,IR,Lower Body
 DAL,Matt Duchene,C,IR,Abdomen
 DAL,Radek Faksa,C,IR,Lower Body
 DAL,Tyler Myers,D,Out,Lower Body
-DET,John Gibson,G,Day-To-Day,Undisclosed
+DET,John Gibson,G,Out,Undisclosed
 DET,Mason Appleton,C,IR,Undisclosed
 DET,Michael Rasmussen,C,Out,Lower Body
 DET,Sam Montembeault,G,IR,Lower Body
@@ -66,14 +66,12 @@ SEA,Mackie Samoskevich,RW,IR,Upper Body
 SJS,Igor Chernyshov,LW,IR,Upper Body
 SJS,Quentin Musty,LW,IR,Upper Body
 STL,Dillon Dube,C,IR,Neck
-STL,Robert Thomas,C,Day-To-Day,Lower Body
 STL,Torey Krug,D,IR,Ankle
 STL,Tyler Tucker,D,IR,Knee
 TBL,Andrei Vasilevskiy,G,Out,Undisclosed
 TBL,Brandon Hagel,LW,IR,Lower Body
 TBL,Conor Geekie,C,IR,Shoulder
 TBL,Emil Lilleberg,D,IR,Lower Body
-TBL,Nikita Kucherov,RW,Day-To-Day,Upper Body
 TBL,Pontus Holmberg,RW,IR,Lower Body
 TOR,Cade Webber,D,IR,Elbow
 TOR,Chris Tanev,D,IR,Lower Body
@@ -84,7 +82,6 @@ TOR,Miles Wood,LW,IR,Undisclosed
 TOR,William Villeneuve,D,IR,Knee
 UTA,Maveric Lamoureux,D,IR,Shoulder
 UTA,Michael Carcone,LW,IR,Upper Body
-UTA,Mikhail Sergachev,D,IR,Lower Body
 VAN,Elias Pettersson,C,Day-To-Day,Head
 VAN,Filip Chytil,C,IR,Upper Body
 VAN,Guillaume Brisebois,D,IR,Undisclosed
