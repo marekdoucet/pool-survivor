@@ -1,8 +1,6 @@
 game_date,away,home,team,goalie,status,updated
 2026-12-20,ANA,EDM,ANA,,Expected,"Dec 20, 6:18 PM"
 2026-12-20,ANA,EDM,EDM,,Confirmed,"Dec 20, 6:18 PM"
-2026-12-20,DAL,WPG,DAL,,Confirmed,"Dec 20, 6:18 PM"
-2026-12-20,DAL,WPG,WPG,,Confirmed,"Dec 20, 6:18 PM"
 2026-12-20,LAK,BUF,BUF,,Confirmed,"Dec 20, 6:18 PM"
 2026-12-20,LAK,BUF,LAK,Carter George,Confirmed,"Dec 20, 6:18 PM"
 2026-12-20,NSH,NJD,NJD,,Confirmed,"Dec 20, 6:18 PM"
@@ -11,5 +9,3 @@ game_date,away,home,team,goalie,status,updated
 2026-12-20,NYR,NYI,NYR,,Confirmed,"Dec 20, 6:18 PM"
 2026-12-20,SEA,COL,COL,,Confirmed,"Dec 20, 6:18 PM"
 2026-12-20,SEA,COL,SEA,,Expected,"Dec 20, 6:18 PM"
-2026-12-20,TBL,DET,DET,,Confirmed,"Dec 20, 6:18 PM"
-2026-12-20,TBL,DET,TBL,,Confirmed,"Dec 20, 6:18 PM"
