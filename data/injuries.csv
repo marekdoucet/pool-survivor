@@ -1,13 +1,11 @@
 team,player,pos,status,injury
 ANA,Jeff Malott,LW,IR,Lower Body
-ANA,Ryan Poehling,C,Day-To-Day,Upper Body
 ANA,Tim Washe,C,IR,Hamstring
 ANA,Troy Terry,RW,Out,Lower Body
 BOS,Elias Lindholm,C,IR,Wrist
 BOS,Hampus Lindholm,D,IR,Upper Body
 BOS,Nikita Zadorov,D,IR,Forearm
 BOS,Will Borgen,D,Out,Undisclosed
-BUF,Beck Malenstyn,LW,Day-To-Day,Illness
 BUF,Jason Zucker,LW,IR,Upper Body
 BUF,Jiri Kulich,C,Out,Lower Body
 BUF,Matt Grzelcyk,D,IR,Lower Body
@@ -16,7 +14,7 @@ BUF,Noah Ostlund,C,IR,Lower Body
 BUF,Ukko-Pekka Luukkonen,G,Out,Lower Body
 CGY,Brennan Othmann,LW,IR,Upper Body
 CGY,Kevin Bahl,D,IR,Achilles
-CGY,Zayne Parekh,D,Day-To-Day,Upper Body
+CGY,Zayne Parekh,D,Out,Upper Body
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 CHI,Patrick Kane,RW,IR,Lower Body
@@ -28,9 +26,8 @@ COL,Trent Miner,G,Out,Lower Body
 DAL,Matt Duchene,C,IR,Abdomen
 DAL,Mikko Rantanen,RW,IR,Hand
 DAL,Radek Faksa,C,IR,Lower Body
-DAL,Tyler Myers,D,Day-To-Day,Lower Body
 DAL,Tyler Seguin,C,IR,Lower Body
-DET,Ben Chiarot,D,Day-To-Day,Upper Body
+DET,Ben Chiarot,D,Out,Upper Body
 DET,Mason Appleton,C,IR,Undisclosed
 DET,Sam Montembeault,G,IR,Lower Body
 EDM,Filip Hallander,C,IR,Knee
@@ -40,6 +37,7 @@ EDM,Trent Frederic,C,IR,Undisclosed
 EDM,Zach Hyman,LW,IR,Impaired Vision
 FLA,Jonah Gadjovich,LW,IR,Neck
 LAK,Darcy Kuemper,G,IR,Lower Body
+LAK,Kevin Fiala,LW,Out,Personal
 MIN,Yakov Trenin,C,IR,Lower Body
 NJD,Brett Pesce,D,IR,Neck
 NJD,Johnathan Kovacevic,D,IR,Ankle
@@ -68,7 +66,7 @@ PIT,Evgeni Malkin,C,Out,Upper Body
 PIT,Owen Pickering,D,Out,Shoulder
 PIT,Rickard Rakell,RW,IR,Upper Body
 PIT,Ryan Graves,D,IR,Knee
-PIT,Samuel Girard,D,Out,Undisclosed
+PIT,Samuel Girard,D,Out,Lower Body
 PIT,Trevor van Riemsdyk,D,IR,Upper Body
 SEA,Berkly Catton,C,IR,Knee
 SEA,Mackie Samoskevich,RW,IR,Upper Body
@@ -101,9 +99,9 @@ VAN,Zeev Buium,D,IR,Lower Body
 VGK,Brett Howden,C,IR,Arm
 VGK,Victor Olofsson,LW,Day-To-Day,Undisclosed
 WPG,Dylan DeMelo,D,IR,Lower Body
-WPG,Elias Salomonsson,D,Day-To-Day,Undisclosed
-WPG,Kyle Connor,LW,Day-To-Day,Undisclosed
+WPG,Elias Salomonsson,D,Out,Lower Body
 WPG,Nick Bjugstad,C,IR,Pectoral
 WPG,Nico Daws,G,Out,Undisclosed
+WPG,Tyrel Bauer,D,IR,Personal
 WSH,Boone Jenner,C,IR,Finger
 WSH,Jakob Chychrun,D,IR,Upper Body
