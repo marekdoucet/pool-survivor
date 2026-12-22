@@ -58,9 +58,9 @@ NYR,Oliver Bjorkstrand,RW,IR,Upper Body
 OTT,Warren Foegele,LW,IR,Jaw
 OTT,William Eklund,LW,IR,Ankle
 PHI,Dan Vladar,G,IR,Lower Body
-PHI,Matvei Michkov,RW,Out,Upper Body
+PHI,Matvei Michkov,RW,Day-To-Day,Upper Body
 PHI,Nikita Grebenkin,RW,IR,Back
-PHI,Owen Tippett,RW,Out,Lower Body
+PHI,Owen Tippett,RW,Day-To-Day,Lower Body
 PIT,Blake Lizotte,C,IR,Lower Body
 PIT,Egor Chinakhov,RW,IR,Lower Body
 PIT,Evgeni Malkin,C,Day-To-Day,Upper Body
@@ -98,6 +98,7 @@ VAN,Mackenzie MacEachern,LW,IR,Undisclosed
 VAN,Thatcher Demko,G,IR,Hip
 VAN,Zeev Buium,D,IR,Lower Body
 VGK,Brett Howden,C,IR,Arm
+VGK,Victor Olofsson,LW,Day-To-Day,Undisclosed
 WPG,Dylan DeMelo,D,IR,Lower Body
 WPG,Elias Salomonsson,D,Day-To-Day,Undisclosed
 WPG,Kyle Connor,LW,Day-To-Day,Undisclosed
