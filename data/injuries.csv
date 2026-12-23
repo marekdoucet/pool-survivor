@@ -1,7 +1,7 @@
 team,player,pos,status,injury
 ANA,Jeff Malott,LW,IR,Lower Body
 ANA,Tim Washe,C,IR,Hamstring
-ANA,Troy Terry,RW,Day-To-Day,Lower Body
+ANA,Troy Terry,RW,Out,Lower Body
 BOS,Elias Lindholm,C,IR,Wrist
 BOS,Hampus Lindholm,D,IR,Upper Body
 BOS,Nikita Zadorov,D,IR,Forearm
@@ -20,7 +20,7 @@ CGY,Zayne Parekh,D,Day-To-Day,Upper Body
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 CHI,Patrick Kane,RW,IR,Lower Body
-CHI,Spencer Knight,G,Out,Illness
+CHI,Spencer Knight,G,Day-To-Day,Illness
 COL,Josh Manson,D,IR,Ankle
 COL,Logan O'Connor,RW,Out,Upper Body
 COL,Mackenzie Blackwood,G,Out,Ankle
@@ -86,7 +86,7 @@ TBL,Conor Geekie,C,IR,Shoulder
 TBL,Emil Lilleberg,D,IR,Lower Body
 TBL,Pontus Holmberg,RW,IR,Lower Body
 TBL,Yanni Gourde,C,Out,Lower Body
-TOR,Cade Webber,D,IR,Elbow
+TOR,Cade Webber,D,IR,ir-nr
 TOR,Chris Tanev,D,IR,Lower Body
 TOR,Elvis Merzlikins,G,IR,Shoulder
 TOR,Marshall Rifai,D,IR,Lower Body
