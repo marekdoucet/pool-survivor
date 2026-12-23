@@ -24,6 +24,7 @@ COL,Josh Manson,D,IR,Ankle
 COL,Logan O'Connor,RW,Out,Upper Body
 COL,Mackenzie Blackwood,G,Out,Ankle
 COL,Trent Miner,G,Out,Lower Body
+DAL,Jason Robertson,LW,Day-To-Day,Lower Body
 DAL,Matt Duchene,C,IR,Abdomen
 DAL,Mikko Rantanen,RW,IR,Hand
 DAL,Radek Faksa,C,IR,Lower Body
@@ -72,6 +73,7 @@ PIT,Trevor van Riemsdyk,D,IR,Upper Body
 SEA,Berkly Catton,C,IR,Knee
 SEA,Mackie Samoskevich,RW,IR,Upper Body
 SJS,Igor Chernyshov,LW,IR,Upper Body
+SJS,Ivar Stenberg,LW,Out,Lower Body
 SJS,Quentin Musty,LW,IR,Upper Body
 SJS,Yaroslav Askarov,G,IR,Hand
 STL,Dillon Dube,C,IR,Neck
@@ -98,7 +100,7 @@ VAN,Mackenzie MacEachern,LW,IR,Undisclosed
 VAN,Thatcher Demko,G,IR,Hip
 VAN,Zeev Buium,D,IR,Lower Body
 VGK,Brett Howden,C,IR,Arm
-VGK,Victor Olofsson,LW,Day-To-Day,Undisclosed
+VGK,Victor Olofsson,LW,Out,Undisclosed
 WPG,Dylan DeMelo,D,IR,Lower Body
 WPG,Elias Salomonsson,D,Out,Lower Body
 WPG,Nick Bjugstad,C,IR,Pectoral
