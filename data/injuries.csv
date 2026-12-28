@@ -9,12 +9,12 @@ BOS,Nikita Zadorov,D,IR,Forearm
 BOS,Will Borgen,D,IR,Undisclosed
 BUF,Jason Zucker,LW,IR,Upper Body
 BUF,Jiri Kulich,C,Day-To-Day,Lower Body
-BUF,Josh Norris,C,Day-To-Day,Undisclosed
+BUF,Josh Norris,C,Out,Leg
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Lower Body
 BUF,Ukko-Pekka Luukkonen,G,Day-To-Day,Lower Body
-CBJ,Adam Fantilli,C,Day-To-Day,Illness
+CBJ,Adam Fantilli,C,Out,Illness
 CBJ,Dmitri Voronkov,LW,Out,Lower Body
 CGY,Brennan Othmann,LW,IR,Upper Body
 CGY,Kevin Bahl,D,IR,Achilles
@@ -22,7 +22,7 @@ CGY,Zayne Parekh,D,Day-To-Day,Upper Body
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 COL,Josh Manson,D,IR,Ankle
-COL,Logan O'Connor,RW,Day-To-Day,Upper Body
+COL,Logan O'Connor,RW,Out,Upper Body
 COL,Mackenzie Blackwood,G,Out,Ankle
 COL,Trent Miner,G,Out,Lower Body
 DAL,Casey DeSmith,G,Out,Personal
@@ -36,13 +36,15 @@ DET,Sam Montembeault,G,IR,Lower Body
 DET,Viktor Arvidsson,LW,Day-To-Day,Upper Body
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
-EDM,Shakir Mukhamadullin,D,Day-To-Day,Undisclosed
-EDM,Trent Frederic,C,IR,Undisclosed
+EDM,Shakir Mukhamadullin,D,Out,Undisclosed
+EDM,Trent Frederic,C,IR,Upper Body
 EDM,Zach Hyman,LW,IR,Impaired Vision
 FLA,Jonah Gadjovich,LW,IR,Neck
 LAK,Darcy Kuemper,G,IR,Lower Body
+LAK,Mikey Anderson,D,IR,Lower Body
+MIN,Marcus Foligno,LW,Day-To-Day,Undisclosed
 MIN,Yakov Trenin,C,IR,Lower Body
-MIN,Zach Bogosian,D,Day-To-Day,Lower Body
+MIN,Zach Bogosian,D,Out,Lower Body
 NJD,Brett Pesce,D,IR,Neck
 NJD,Cody Glass,C,Out,Upper Body
 NJD,Johnathan Kovacevic,D,IR,Ankle
@@ -50,7 +52,7 @@ NSH,Mavrik Bourque,C,Day-To-Day,Upper Body
 NYI,Alexander Romanov,D,IR,Knee
 NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Bo Horvat,C,IR,Lower Body
-NYI,Ilya Sorokin,G,Day-To-Day,Lower Body
+NYI,Ilya Sorokin,G,Out,Lower Body
 NYI,Kyle Palmieri,C,IR,Knee
 NYI,Mitchell Chaffee,RW,Out,Lower Body
 NYI,Ryan Pulock,D,IR,Shoulder
@@ -62,7 +64,6 @@ NYR,Joe Veleno,C,IR,Lower Body
 NYR,Oliver Bjorkstrand,RW,IR,Upper Body
 OTT,Warren Foegele,LW,IR,Jaw
 OTT,William Eklund,LW,IR,Ankle
-PHI,Dan Vladar,G,IR,Lower Body
 PHI,Nikita Grebenkin,RW,IR,Back
 PHI,Owen Tippett,RW,IR,Lower Body
 PIT,Blake Lizotte,C,IR,Lower Body
@@ -76,7 +77,7 @@ PIT,Samuel Girard,D,IR,Lower Body
 PIT,Trevor van Riemsdyk,D,IR,Upper Body
 SEA,Berkly Catton,C,IR,Knee
 SEA,Mackie Samoskevich,RW,IR,Upper Body
-SEA,Ryker Evans,D,Day-To-Day,Upper Body
+SEA,Ryker Evans,D,IR,Upper Body
 SJS,Igor Chernyshov,LW,IR,Upper Body
 SJS,Michael Misa,C,Day-To-Day,Upper Body
 SJS,Quentin Musty,LW,IR,Upper Body
