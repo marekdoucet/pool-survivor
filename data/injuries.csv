@@ -2,7 +2,7 @@ team,player,pos,status,injury
 ANA,Jeff Malott,LW,IR,Lower Body
 ANA,Tim Washe,C,IR,Hamstring
 ANA,Troy Terry,RW,IR,Lower Body
-ANA,Ville Husso,G,Day-To-Day,Lower Body
+ANA,Ville Husso,G,Out,Lower Body
 BOS,Elias Lindholm,C,IR,Wrist
 BOS,Hampus Lindholm,D,IR,Upper Body
 BOS,Nikita Zadorov,D,IR,Forearm
@@ -12,16 +12,11 @@ BUF,Josh Norris,C,Out,Lower Body
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Lower Body
-BUF,Ukko-Pekka Luukkonen,G,Day-To-Day,Lower Body
-CBJ,Adam Fantilli,C,Day-To-Day,Illness
 CBJ,Dmitri Voronkov,LW,Out,Lower Body
 CGY,Kevin Bahl,D,IR,Achilles
-CGY,Zayne Parekh,D,Day-To-Day,Upper Body
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 CHI,Patrick Kane,RW,Out,Foot
-CHI,Teuvo Teravainen,C,Day-To-Day,Lower Body
-COL,Josh Manson,D,IR,Ankle
 COL,Logan O'Connor,RW,Out,Upper Body
 COL,Mackenzie Blackwood,G,Out,Ankle
 COL,Trent Miner,G,Out,Lower Body
@@ -46,7 +41,6 @@ LAK,Mikey Anderson,D,IR,Lower Body
 MIN,Yakov Trenin,C,IR,Lower Body
 MIN,Zach Bogosian,D,IR,Lower Body
 NJD,Brett Pesce,D,IR,Neck
-NJD,Cody Glass,C,Day-To-Day,Upper Body
 NJD,Johnathan Kovacevic,D,IR,Ankle
 NSH,Mavrik Bourque,C,IR,Upper Body
 NSH,Ross Colton,C,Day-To-Day,Upper Body
@@ -55,7 +49,6 @@ NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Bo Horvat,C,IR,Lower Body
 NYI,Kyle Palmieri,C,IR,Knee
 NYI,Mitchell Chaffee,RW,Out,Lower Body
-NYI,Ryan Pulock,D,IR,Shoulder
 NYR,Aidan Thompson,C,IR,Undisclosed
 NYR,Alberts Smits,D,IR,Upper Body
 NYR,Eeli Tolvanen,RW,IR,Lower Body
@@ -73,7 +66,6 @@ PIT,Rickard Rakell,RW,IR,Upper Body
 PIT,Ryan Graves,D,IR,Knee
 PIT,Samuel Girard,D,IR,Lower Body
 SEA,Berkly Catton,C,IR,Knee
-SEA,Mackie Samoskevich,RW,IR,Upper Body
 SEA,Ryker Evans,D,IR,Upper Body
 SJS,Michael Misa,C,Day-To-Day,Upper Body
 SJS,Yaroslav Askarov,G,IR,Hand
