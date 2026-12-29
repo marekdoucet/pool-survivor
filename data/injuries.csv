@@ -33,22 +33,23 @@ DAL,Mikko Rantanen,RW,IR,Finger
 DAL,Radek Faksa,C,IR,Lower Body
 DAL,Tyler Seguin,C,IR,Lower Body
 DET,Mason Appleton,C,IR,Undisclosed
+DET,Michael Brandsegg-Nygard,RW,Day-To-Day,Upper Body
 DET,Sam Montembeault,G,IR,Lower Body
 DET,Viktor Arvidsson,LW,Out,Upper Body
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
-EDM,Shakir Mukhamadullin,D,Day-To-Day,Undisclosed
+EDM,Shakir Mukhamadullin,D,Out,Undisclosed
 EDM,Trent Frederic,C,IR,Upper Body
 EDM,Zach Hyman,LW,IR,Impaired Vision
 FLA,Jonah Gadjovich,LW,IR,Neck
 LAK,Darcy Kuemper,G,IR,Lower Body
-LAK,Erik Haula,LW,Day-To-Day,Undisclosed
 LAK,Mikey Anderson,D,IR,Lower Body
 MIN,Yakov Trenin,C,IR,Lower Body
-MIN,Zach Bogosian,D,Out,Lower Body
+MIN,Zach Bogosian,D,IR,Lower Body
 NJD,Brett Pesce,D,IR,Neck
 NJD,Cody Glass,C,Day-To-Day,Upper Body
 NJD,Johnathan Kovacevic,D,IR,Ankle
+NSH,Ross Colton,C,Out,Upper Body
 NYI,Alexander Romanov,D,IR,Knee
 NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Bo Horvat,C,IR,Lower Body
@@ -82,8 +83,10 @@ SJS,Zack Ostapchuk,C,IR,Lower Body
 STL,Dillon Dube,C,IR,Neck
 STL,Torey Krug,D,IR,Ankle
 TBL,Brandon Hagel,LW,Out,Lower Body
+TBL,Charle-Edouard D'Astous,D,Day-To-Day,Undisclosed
 TBL,Conor Geekie,C,IR,Shoulder
 TBL,Emil Lilleberg,D,IR,Lower Body
+TBL,Jake Guentzel,C,Out,Undisclosed
 TBL,Pontus Holmberg,RW,IR,Lower Body
 TBL,Sam O'Reilly,RW,Out,Upper Body
 TBL,Yanni Gourde,C,Out,Lower Body
@@ -94,7 +97,7 @@ TOR,Miles Wood,LW,IR,Undisclosed
 TOR,William Villeneuve,D,IR,Knee
 UTA,Maveric Lamoureux,D,IR,Shoulder
 UTA,Michael Carcone,LW,IR,Upper Body
-VAN,Arshdeep Bains,LW,Day-To-Day,Undisclosed
+VAN,Arshdeep Bains,LW,Out,Upper Body
 VAN,Cole Reinhardt,LW,IR,Abdomen
 VAN,Elias Pettersson,C,IR,Upper Body
 VAN,Filip Chytil,C,IR,Upper Body
@@ -109,7 +112,5 @@ VGK,Victor Olofsson,LW,Out,Undisclosed
 WPG,Gabriel Vilardi,C,IR,Undisclosed
 WPG,Nick Bjugstad,C,IR,Pectoral
 WPG,Nico Daws,G,IR,Undisclosed
-WPG,Vladislav Namestnikov,C,Day-To-Day,Illness
 WSH,Boone Jenner,C,IR,Finger
 WSH,Jordan Kyrou,RW,Out,Upper Body
-WSH,Matt Roy,D,Day-To-Day,Undisclosed
