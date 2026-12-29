@@ -5,11 +5,10 @@ ANA,Troy Terry,RW,IR,Lower Body
 ANA,Ville Husso,G,Day-To-Day,Lower Body
 BOS,Elias Lindholm,C,IR,Wrist
 BOS,Hampus Lindholm,D,IR,Upper Body
-BOS,Jeremy Swayman,G,Day-To-Day,Illness
 BOS,Nikita Zadorov,D,IR,Forearm
 BOS,Will Borgen,D,IR,Undisclosed
 BUF,Jason Zucker,LW,IR,Upper Body
-BUF,Josh Norris,C,Out,Leg
+BUF,Josh Norris,C,Out,Lower Body
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Lower Body
@@ -20,7 +19,7 @@ CGY,Kevin Bahl,D,IR,Achilles
 CGY,Zayne Parekh,D,Day-To-Day,Upper Body
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
-CHI,Patrick Kane,RW,Day-To-Day,Foot
+CHI,Patrick Kane,RW,Out,Foot
 CHI,Teuvo Teravainen,C,Day-To-Day,Lower Body
 COL,Josh Manson,D,IR,Ankle
 COL,Logan O'Connor,RW,Out,Upper Body
@@ -49,6 +48,7 @@ MIN,Zach Bogosian,D,IR,Lower Body
 NJD,Brett Pesce,D,IR,Neck
 NJD,Cody Glass,C,Day-To-Day,Upper Body
 NJD,Johnathan Kovacevic,D,IR,Ankle
+NSH,Mavrik Bourque,C,IR,Upper Body
 NSH,Ross Colton,C,Day-To-Day,Upper Body
 NYI,Alexander Romanov,D,IR,Knee
 NYI,Anthony Duclair,LW,IR,Lower Body
@@ -72,7 +72,6 @@ PIT,Owen Pickering,D,Out,Shoulder
 PIT,Rickard Rakell,RW,IR,Upper Body
 PIT,Ryan Graves,D,IR,Knee
 PIT,Samuel Girard,D,IR,Lower Body
-PIT,Trevor van Riemsdyk,D,IR,ir
 SEA,Berkly Catton,C,IR,Knee
 SEA,Mackie Samoskevich,RW,IR,Upper Body
 SEA,Ryker Evans,D,IR,Upper Body
@@ -82,7 +81,7 @@ SJS,Zack Ostapchuk,C,IR,Lower Body
 STL,Dillon Dube,C,IR,Neck
 STL,Torey Krug,D,IR,Ankle
 TBL,Brandon Hagel,LW,Day-To-Day,Lower Body
-TBL,Charle-Edouard D'Astous,D,Day-To-Day,Undisclosed
+TBL,Charle-Edouard D'Astous,D,Out,Undisclosed
 TBL,Conor Geekie,C,IR,Shoulder
 TBL,Emil Lilleberg,D,IR,Lower Body
 TBL,Jake Guentzel,C,Out,Head
@@ -110,6 +109,5 @@ VGK,Rasmus Andersson,D,Day-To-Day,Lower Body
 VGK,Victor Olofsson,LW,Day-To-Day,Undisclosed
 WPG,Gabriel Vilardi,C,IR,Undisclosed
 WPG,Nick Bjugstad,C,IR,Pectoral
-WPG,Nico Daws,G,IR,Undisclosed
 WSH,Boone Jenner,C,IR,Finger
 WSH,Jordan Kyrou,RW,Day-To-Day,Upper Body
