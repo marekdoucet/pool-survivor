@@ -1,10 +1,6 @@
 game_date,away,home,team,goalie,status,updated
-2026-12-29,DET,NYR,DET,,Confirmed,"Dec 29, 6:18 PM"
-2026-12-29,DET,NYR,NYR,,Confirmed,"Dec 29, 6:18 PM"
 2026-12-29,NJD,UTA,NJD,,Confirmed,"Dec 29, 6:18 PM"
 2026-12-29,NJD,UTA,UTA,,Confirmed,"Dec 29, 6:18 PM"
-2026-12-29,NSH,TBL,NSH,,Expected,"Dec 29, 6:18 PM"
-2026-12-29,NSH,TBL,TBL,,Confirmed,"Dec 29, 6:18 PM"
 2026-12-29,PHI,SEA,PHI,,Confirmed,"Dec 29, 6:18 PM"
 2026-12-29,PHI,SEA,SEA,,Expected,"Dec 29, 6:18 PM"
 2026-12-29,SJS,CGY,CGY,,Confirmed,"Dec 29, 6:18 PM"
@@ -13,5 +9,3 @@ game_date,away,home,team,goalie,status,updated
 2026-12-29,STL,COL,STL,,Expected,"Dec 29, 6:18 PM"
 2026-12-29,TOR,ANA,ANA,,Confirmed,"Dec 29, 6:18 PM"
 2026-12-29,TOR,ANA,TOR,,Expected,"Dec 29, 6:18 PM"
-2026-12-29,VGK,CHI,CHI,,Expected,"Dec 29, 6:18 PM"
-2026-12-29,VGK,CHI,VGK,,Expected,"Dec 29, 6:18 PM"
