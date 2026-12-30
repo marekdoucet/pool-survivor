@@ -18,7 +18,7 @@ CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 CHI,Patrick Kane,RW,Out,Foot
 COL,Logan O'Connor,RW,Out,Upper Body
-COL,Mackenzie Blackwood,G,Out,Ankle
+COL,Mackenzie Blackwood,G,IR,Ankle
 COL,Trent Miner,G,Out,Lower Body
 DAL,Casey DeSmith,G,Out,Personal
 DAL,Jason Robertson,LW,IR,Lower Body
@@ -27,9 +27,8 @@ DAL,Mikko Rantanen,RW,IR,Finger
 DAL,Radek Faksa,C,IR,Lower Body
 DAL,Tyler Seguin,C,IR,Lower Body
 DET,Mason Appleton,C,IR,Undisclosed
-DET,Michael Brandsegg-Nygard,RW,Day-To-Day,Upper Body
 DET,Sam Montembeault,G,IR,Lower Body
-DET,Viktor Arvidsson,LW,Day-To-Day,Upper Body
+DET,Viktor Arvidsson,LW,IR,Upper Body
 EDM,Filip Hallander,C,IR,Knee
 EDM,Frederik Andersen,G,IR,Knee
 EDM,Shakir Mukhamadullin,D,Day-To-Day,Undisclosed
@@ -41,9 +40,8 @@ LAK,Mikey Anderson,D,IR,Lower Body
 MIN,Yakov Trenin,C,IR,Lower Body
 MIN,Zach Bogosian,D,IR,Lower Body
 NJD,Brett Pesce,D,IR,Neck
-NJD,Johnathan Kovacevic,D,IR,Ankle
+NJD,Luke Hughes,D,Out,Lower Body
 NSH,Mavrik Bourque,C,IR,Upper Body
-NSH,Ross Colton,C,Day-To-Day,Upper Body
 NYI,Alexander Romanov,D,IR,Knee
 NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Bo Horvat,C,IR,Lower Body
@@ -67,19 +65,19 @@ PIT,Ryan Graves,D,IR,Knee
 PIT,Samuel Girard,D,IR,Lower Body
 SEA,Berkly Catton,C,IR,Knee
 SEA,Ryker Evans,D,IR,Upper Body
-SJS,Michael Misa,C,Day-To-Day,Upper Body
+SJS,Michael Misa,C,Out,Upper Body
 SJS,Yaroslav Askarov,G,IR,Hand
 SJS,Zack Ostapchuk,C,IR,Lower Body
 STL,Dillon Dube,C,IR,Neck
 STL,Torey Krug,D,IR,Ankle
-TBL,Brandon Hagel,LW,Day-To-Day,Lower Body
+TBL,Brandon Hagel,LW,Out,Lower Body
 TBL,Charle-Edouard D'Astous,D,Out,Undisclosed
 TBL,Conor Geekie,C,IR,Shoulder
 TBL,Emil Lilleberg,D,IR,Lower Body
 TBL,Jake Guentzel,C,Out,Head
 TBL,Pontus Holmberg,RW,IR,Lower Body
-TBL,Sam O'Reilly,RW,Out,Upper Body
-TBL,Yanni Gourde,C,Out,Lower Body
+TBL,Sam O'Reilly,RW,IR,Upper Body
+TBL,Yanni Gourde,C,IR,Lower Body
 TOR,Elvis Merzlikins,G,IR,Shoulder
 TOR,Marshall Rifai,D,IR,Lower Body
 TOR,Max Domi,C,IR,Back
@@ -97,8 +95,6 @@ VAN,Mackenzie MacEachern,LW,IR,Undisclosed
 VAN,Thatcher Demko,G,IR,Hip
 VAN,Zeev Buium,D,IR,Lower Body
 VGK,Brett Howden,C,IR,Arm
-VGK,Rasmus Andersson,D,Day-To-Day,Lower Body
-VGK,Victor Olofsson,LW,Day-To-Day,Undisclosed
 WPG,Gabriel Vilardi,C,IR,Undisclosed
 WPG,Nick Bjugstad,C,IR,Pectoral
 WSH,Boone Jenner,C,IR,Finger
