@@ -1,7 +1,7 @@
 team,player_id,first_name,last_name,position,games,goals,points,headshot,action,color,season
 ANA,8483445,Cutter,Gauthier,L,40,32,47,https://assets.nhle.com/mugs/nhl/20262027/ANA/8483445.png,https://assets.nhle.com/mugs/actionshots/1296x729/8483445.jpg,#cf4520,20262027
 BOS,8477956,David,Pastrnak,R,33,12,39,https://assets.nhle.com/mugs/nhl/20262027/BOS/8477956.png,https://assets.nhle.com/mugs/actionshots/1296x729/8477956.jpg,#ffb81c,20262027
-BUF,8479420,Tage,Thompson,C,39,24,45,https://assets.nhle.com/mugs/nhl/20262027/BUF/8479420.png,https://assets.nhle.com/mugs/actionshots/1296x729/8479420.jpg,#ffb81c,20262027
+BUF,8479420,Tage,Thompson,C,40,24,46,https://assets.nhle.com/mugs/nhl/20262027/BUF/8479420.png,https://assets.nhle.com/mugs/actionshots/1296x729/8479420.jpg,#ffb81c,20262027
 CAR,8478427,Sebastian,Aho,C,39,20,52,https://assets.nhle.com/mugs/nhl/20262027/CAR/8478427.png,https://assets.nhle.com/mugs/actionshots/1296x729/8478427.jpg,#cd001a,20262027
 CBJ,8478460,Zach,Werenski,D,39,9,35,https://assets.nhle.com/mugs/nhl/20262027/CBJ/8478460.png,https://assets.nhle.com/mugs/actionshots/1296x729/8478460.jpg,#c8102e,20262027
 CGY,8480797,Joel,Farabee,L,40,13,30,https://assets.nhle.com/mugs/nhl/20262027/CGY/8480797.png,https://assets.nhle.com/mugs/actionshots/1296x729/8480797.jpg,#c8102e,20262027
@@ -10,7 +10,7 @@ COL,8480069,Cale,Makar,D,34,9,41,https://assets.nhle.com/mugs/nhl/20262027/COL/8
 DAL,8480027,Jason,Robertson,L,36,19,45,https://assets.nhle.com/mugs/nhl/20262027/DAL/8480027.png,https://assets.nhle.com/mugs/actionshots/1296x729/8480027.jpg,#00843d,20262027
 DET,8482078,Lucas,Raymond,L,40,16,40,https://assets.nhle.com/mugs/nhl/20262027/DET/8482078.png,https://assets.nhle.com/mugs/actionshots/1296x729/8482078.jpg,#c8102e,20262027
 EDM,8478402,Connor,McDavid,C,41,28,87,https://assets.nhle.com/mugs/nhl/20262027/EDM/8478402.png,https://assets.nhle.com/mugs/actionshots/1296x729/8478402.jpg,#cf4520,20262027
-FLA,8479314,Matthew,Tkachuk,L,37,10,47,https://assets.nhle.com/mugs/nhl/20262027/FLA/8479314.png,https://assets.nhle.com/mugs/actionshots/1296x729/8479314.jpg,#c8102e,20262027
+FLA,8479314,Matthew,Tkachuk,L,38,11,48,https://assets.nhle.com/mugs/nhl/20262027/FLA/8479314.png,https://assets.nhle.com/mugs/actionshots/1296x729/8479314.jpg,#c8102e,20262027
 LAK,8478550,Artemi,Panarin,L,33,15,45,https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png,https://assets.nhle.com/mugs/actionshots/1296x729/8478550.jpg,#3a3a35,20262027
 MIN,8478864,Kirill,Kaprizov,L,38,23,58,https://assets.nhle.com/mugs/nhl/20262027/MIN/8478864.png,https://assets.nhle.com/mugs/actionshots/1296x729/8478864.jpg,#eaaa00,20262027
 MTL,8483457,Lane,Hutson,D,41,7,40,https://assets.nhle.com/mugs/nhl/20262027/MTL/8483457.png,https://assets.nhle.com/mugs/actionshots/1296x729/8483457.jpg,#a6192e,20262027
