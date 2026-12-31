@@ -7,7 +7,7 @@ BOS,Elias Lindholm,C,IR,Wrist
 BOS,Hampus Lindholm,D,IR,Upper Body
 BOS,Nikita Zadorov,D,IR,Forearm
 BOS,Will Borgen,D,IR,Undisclosed
-BUF,Jack Quinn,RW,Out,Undisclosed
+BUF,Jack Quinn,RW,Day-To-Day,Undisclosed
 BUF,Josh Norris,C,IR,Lower Body
 BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,IR,Lower Body
@@ -36,7 +36,7 @@ EDM,Zach Hyman,LW,IR,Impaired Vision
 FLA,Jonah Gadjovich,LW,IR,Neck
 LAK,Darcy Kuemper,G,IR,Lower Body
 LAK,Mikey Anderson,D,IR,Lower Body
-LAK,Quinton Byfield,RW,Out,Illness
+LAK,Quinton Byfield,RW,Day-To-Day,Illness
 MIN,Yakov Trenin,C,IR,Lower Body
 MIN,Zach Bogosian,D,IR,Lower Body
 NJD,Anton Silaev,D,IR,Concussion
@@ -88,11 +88,13 @@ TOR,Elvis Merzlikins,G,IR,Shoulder
 TOR,Marshall Rifai,D,IR,Lower Body
 TOR,Max Domi,C,IR,Back
 TOR,Miles Wood,LW,IR,Undisclosed
+TOR,Nick Paul,LW,Day-To-Day,Lower Body
 TOR,William Villeneuve,D,IR,Knee
 UTA,Maveric Lamoureux,D,IR,Shoulder
 UTA,Michael Carcone,LW,IR,Upper Body
-VAN,Arshdeep Bains,LW,Out,Upper Body
+VAN,Arshdeep Bains,LW,Day-To-Day,Upper Body
 VAN,Cole Reinhardt,LW,IR,Abdomen
+VAN,Elias N. Pettersson,D,Day-To-Day,Hand
 VAN,Elias Pettersson,C,IR,Upper Body
 VAN,Filip Chytil,C,IR,Upper Body
 VAN,Guillaume Brisebois,D,IR,Undisclosed
