@@ -14,14 +14,13 @@ BUF,Mattias Samuelsson,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Lower Body
 CBJ,Dmitri Voronkov,LW,Out,Lower Body
 CGY,Adam Klapka,RW,Day-To-Day,Upper Body
-CGY,Devin Cooley,G,Out,Undisclosed
+CGY,Devin Cooley,G,Day-To-Day,Undisclosed
 CGY,Kevin Bahl,D,IR,Achilles
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
-CHI,Patrick Kane,RW,Day-To-Day,Foot
 COL,Mackenzie Blackwood,G,IR,Ankle
 COL,Trent Miner,G,Out,Lower Body
-DAL,Arttu Hyry,RW,Out,Lower Body
+DAL,Arttu Hyry,RW,Day-To-Day,Lower Body
 DAL,Jake Oettinger,G,Day-To-Day,Illness
 DAL,Jason Robertson,LW,IR,Lower Body
 DAL,Matt Duchene,C,IR,Abdomen
@@ -42,7 +41,6 @@ MIN,Zach Bogosian,D,IR,Lower Body
 NJD,Anton Silaev,D,IR,Concussion
 NJD,Brett Pesce,D,IR,Neck
 NJD,Luke Hughes,D,Day-To-Day,Lower Body
-NSH,Ross Colton,C,Day-To-Day,Upper Body
 NYI,Alexander Romanov,D,IR,Knee
 NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Ben Hutton,D,IR,Upper Body
@@ -98,7 +96,8 @@ VAN,Mackenzie MacEachern,LW,IR,Undisclosed
 VAN,Thatcher Demko,G,IR,Hip
 VAN,Zeev Buium,D,IR,Lower Body
 VGK,Brett Howden,C,IR,Arm
-VGK,Rasmus Andersson,D,Out,Lower Body
+VGK,Rasmus Andersson,D,Day-To-Day,Lower Body
+VGK,Victor Olofsson,LW,Day-To-Day,Undisclosed
 WPG,Gabriel Vilardi,C,IR,Undisclosed
 WPG,Nick Bjugstad,C,IR,Pectoral
 WSH,Boone Jenner,C,IR,Finger
