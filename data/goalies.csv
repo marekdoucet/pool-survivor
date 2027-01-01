@@ -1,3 +1,11 @@
 game_date,away,home,team,goalie,status,updated
-2026-12-31,NYR,DAL,DAL,,Confirmed,"Dec 31, 6:18 PM"
-2026-12-31,NYR,DAL,NYR,,Confirmed,"Dec 31, 6:18 PM"
+2027-01-01,BOS,CHI,BOS,,Expected,"Jan 1, 2:23 AM"
+2027-01-01,BOS,CHI,CHI,,Expected,"Jan 1, 2:23 AM"
+2027-01-01,FLA,NSH,FLA,,Expected,"Jan 1, 2:23 AM"
+2027-01-01,FLA,NSH,NSH,,Expected,"Jan 1, 2:23 AM"
+2027-01-01,MIN,PIT,MIN,,Confirmed,"Jan 1, 2:23 AM"
+2027-01-01,MIN,PIT,PIT,,Expected,"Jan 1, 2:23 AM"
+2027-01-01,NJD,ANA,ANA,,Confirmed,"Jan 1, 2:23 AM"
+2027-01-01,NJD,ANA,NJD,,Expected,"Jan 1, 2:23 AM"
+2027-01-01,PHI,SJS,PHI,,Expected,"Jan 1, 2:23 AM"
+2027-01-01,PHI,SJS,SJS,,Expected,"Jan 1, 2:23 AM"
