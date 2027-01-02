@@ -1,4 +1,5 @@
 team,player,pos,status,injury
+ANA,Alex Killorn,LW,Day-To-Day,Lower Body
 ANA,Jeff Malott,LW,IR,Lower Body
 ANA,Tim Washe,C,IR,Hamstring
 ANA,Troy Terry,RW,IR,Lower Body
@@ -13,9 +14,10 @@ BUF,Matt Grzelcyk,D,IR,Lower Body
 BUF,Mattias Samuelsson,D,IR,Lower Body
 BUF,Noah Ostlund,C,IR,Lower Body
 CBJ,Dmitri Voronkov,LW,Out,Lower Body
-CGY,Adam Klapka,RW,Day-To-Day,Upper Body
+CGY,Adam Klapka,RW,IR,Upper Body
 CGY,Devin Cooley,G,Day-To-Day,Undisclosed
 CGY,Kevin Bahl,D,IR,Achilles
+CHI,Anton Frondell,C,Day-To-Day,Lower Body
 CHI,Bowen Byram,D,IR,Upper Body
 CHI,Connor Bedard,C,IR,Shoulder
 COL,Mackenzie Blackwood,G,IR,Ankle
@@ -38,9 +40,9 @@ LAK,Mikey Anderson,D,IR,Lower Body
 LAK,Quinton Byfield,RW,Day-To-Day,Illness
 MIN,Yakov Trenin,C,IR,Lower Body
 MIN,Zach Bogosian,D,IR,Lower Body
+NJD,Anthony Mantha,RW,Out,Lower Body
 NJD,Anton Silaev,D,IR,Concussion
 NJD,Brett Pesce,D,IR,Neck
-NJD,Luke Hughes,D,Day-To-Day,Lower Body
 NYI,Alexander Romanov,D,IR,Knee
 NYI,Anthony Duclair,LW,IR,Lower Body
 NYI,Ben Hutton,D,IR,Upper Body
@@ -48,6 +50,7 @@ NYI,Bo Horvat,C,IR,Lower Body
 NYI,Kyle Palmieri,C,IR,Knee
 NYI,Mitchell Chaffee,RW,Out,Lower Body
 NYI,Ryan Pulock,D,IR,Shoulder
+NYI,Scott Mayfield,D,Day-To-Day,Undisclosed
 NYI,Victor Eklund,RW,Day-To-Day,Upper Body
 NYR,Aidan Thompson,C,IR,Undisclosed
 NYR,Alberts Smits,D,IR,Upper Body
@@ -58,15 +61,15 @@ OTT,Warren Foegele,LW,IR,Jaw
 OTT,William Eklund,LW,IR,Ankle
 PHI,Nikita Grebenkin,RW,IR,Back
 PHI,Owen Tippett,RW,IR,Lower Body
+PHI,Travis Konecny,RW,Day-To-Day,Lower Body
 PIT,Blake Lizotte,C,IR,Lower Body
 PIT,Egor Chinakhov,RW,IR,Lower Body
+PIT,Evgeni Malkin,C,Out,Not Injury Related
 PIT,Owen Pickering,D,Out,Shoulder
 PIT,Rickard Rakell,RW,IR,Upper Body
 PIT,Ryan Graves,D,IR,Knee
 SEA,Berkly Catton,C,IR,Knee
 SEA,Ryker Evans,D,IR,Upper Body
-SJS,Michael Misa,C,Day-To-Day,Upper Body
-SJS,Yaroslav Askarov,G,IR,Hand
 SJS,Zack Ostapchuk,C,IR,Lower Body
 STL,Dillon Dube,C,IR,Neck
 STL,Torey Krug,D,IR,Ankle
@@ -78,11 +81,13 @@ TBL,Pontus Holmberg,RW,IR,Lower Body
 TBL,Sam O'Reilly,RW,IR,Upper Body
 TBL,Yanni Gourde,C,IR,Lower Body
 TOR,Elvis Merzlikins,G,IR,Shoulder
+TOR,Jake McCabe,D,Day-To-Day,Undisclosed
 TOR,Marshall Rifai,D,IR,Lower Body
 TOR,Max Domi,C,IR,Back
 TOR,Miles Wood,LW,IR,Undisclosed
-TOR,Nick Paul,LW,Day-To-Day,Lower Body
+TOR,Nick Paul,LW,IR,Lower Body
 TOR,William Villeneuve,D,IR,Knee
+TOR,Zack MacEwen,C,Out,Personal
 UTA,Maveric Lamoureux,D,IR,Shoulder
 UTA,Michael Carcone,LW,IR,Upper Body
 VAN,Arshdeep Bains,LW,Day-To-Day,Upper Body
